@@ -66,6 +66,26 @@ If any of these conditions are missing, the system is considered invalid.
 
 ---
 
+## Budget Priority Order
+
+Budgets are built from the family up, not from the national government down.
+
+1. **Family.** The household budget comes first. A household's first slice of spending (food, shelter, utilities, getting to work, health) is protected from taxation by a prebate on the same formula at every level (Point 01; Point 02 as amended by AMD-002).
+2. **Local.** A local government budgets only what families cannot reasonably do for themselves.
+3. **State.** A state budgets only what local governments cannot reasonably do.
+4. **National.** The national government budgets only its enumerated powers (Enumerated Powers Spending, EPS). Non-Enumerated Spending (NES) may not be debt-financed (Point 05.3) and is subject to taxpayer clawback (Point 05.2).
+
+Rules:
+
+* **P1 — Lower level first.** Every Node at a higher level SHALL state, in its decision package, why the need cannot be met at a lower level.
+* **P2 — No unfunded mandates downward.** A higher level SHALL NOT impose a cost on a lower level or a household without funding it (00E Rule E4).
+* **P3 — Supremacy is limited to enumerated powers.** Federal supremacy reaches only laws "made in Pursuance" of the Constitution (Art. VI, cl. 2); powers not delegated are reserved to the States or the people (Amendment X).
+* **P4 — Public order of claims.** Each household's real order of claims (who gets paid first) SHALL be measurable from its own records and shown on its dashboard.
+
+(Added by AMD-003, proposed 2026-11-29; see amendments/.)
+
+---
+
 ## Control Integration
 
 All AGCL implementation points are governed by the Control Documents:
