@@ -151,11 +151,30 @@ Red team:
 - Prevention lowers chronic disease but cannot remove aging or every cancer; Layer 4 stays.
 - The link from tax stress to illness is a hypothesis.
 
-Blue team:
-- Today's family of six pays three layers of tax and sees only one.
-- About 90% of health spending goes to conditions shaped largely by daily habits; membership medicine pays doctors to prevent them.
-- AGCL returns roughly 600 work-hours a year to a one-income family of six in this sample.
-- A rule-bound, published money supply ends the transfer from savers to first receivers of new money.
+Blue team (revised 2026-12-03, per James):
+
+1. Prices are always set by offer, bid and acceptance.
+   - In an open market no one "sets" a price; a seller offers, a buyer bids, and a sale happens only when both accept. Administered prices such as the Medicare fee schedule are the exception, and the exception is what distorts.
+   - The red-team claim that prices fall only if wages are cut assumes prices are fixed. They are not. When embedded taxes leave a seller's costs, a competitor offers a lower price and takes the sale; the seller who holds the old price loses customers. Competition, not a decree, pushes the price down.
+   - Workers do not need a cut in take-home pay: with income and payroll taxes gone, the paycheck a worker keeps rises even if gross pay is unchanged (NBER WP 12732: factor prices fall relative to consumer prices).
+
+2. Even communist parties found that the price system works, and they kept political control while using it.
+   - China (from 1978): Deng Xiaoping's reforms returned farmland to households, raised state procurement prices, and used a "dual track" that moved a growing share of trade from the plan to the market. By 2018 to 2019, Chinese officials themselves said private firms produced more than 60% of GDP, 70% of innovation and more than 80% of urban employment ("56789", NDRC, 2019).
+   - Vietnam (from 1986): Doi Moi followed near-collapse and famine. Farms were decollectivized and private enterprise allowed. Inflation fell from 300 to 400% a year in the mid to late 1980s to about 8% by 1993; the poverty rate fell from almost 60% to 14% between 1993 and 2014 (IMF, 2018).
+   - How they kept control: the party kept its monopoly on political power (no free elections or free press); the state kept the "commanding heights" (state banks, energy, telecom, land owned by the state and leased); it controlled credit and capital flows; it moved gradually ("crossing the river by feeling the stones"); and rising prosperity bought public acceptance. An Asian Development Bank study put it plainly: China's reform succeeded without complete market liberalization, without privatization and secure property rights, and without democracy.
+   - Witness agreement (Mises, Hayek): the calculation and knowledge problems, confirmed by the very parties that rejected markets in theory. They kept the plan's flag but adopted market prices because planning failed.
+   - Lesson for the AGCL: if price freedom lifts hundreds of millions out of poverty under a one-party state, it will work better under a constitutional republic that adds what those states withhold: secure private property, enumerated and limited government, sound money and real exit. The tools the CCP and the Vietnamese party use to stay in control (state banks, discretionary money creation, state land ownership, unreviewable discretion) are the same tools the AGCL controls forbid (Point 03; 00C property; 00D exit; 00I no discretion).
+   - Mixed systems invite corruption: the World Bank found China's transitional dual-price system invited pervasive corruption, because insiders could buy at the plan price and sell at the market price. That is the strongest case for a clean break rather than a long mixed system.
+
+3. Today's family of six pays three layers of tax (visible, embedded, inflation) and sees only one.
+
+4. About 90% of health spending goes to conditions shaped largely by daily habits; membership medicine pays doctors to prevent them instead of billing codes when patients are sick.
+
+5. AGCL returns roughly 600 work-hours a year to the one-income family of six in this sample.
+
+6. A rule-bound, published money supply ends the transfer from savers to the first receivers of new money.
+
+Red-team note on point 2: China's and Vietnam's growth came with censorship, insecure property (state land, crackdowns on private tech and education firms) and official statistics that are hard to verify. They show that markets produce wealth; they do not show that markets alone protect liberty. The AGCL must supply the liberty side through its controls.
 
 ---
 
@@ -182,4 +201,5 @@ Blue team:
 - St. Louis Fed, "The Rise and Fall of M2" (2023)
 - FRED 3-month T-bill annual rates (RIFSGFSM03NA)
 - BLS CPI (via inflation calculators citing CPI-U)
+- IMF, "Vietnam: Raising Millions Out of Poverty" (2018); World Bank, Zhang (2019) on SOE and private shares; NDRC "56789" (2019, via PwC China Economic Quarterly Q1 2020); ADB Institute Research Paper 9 (China reform); World Bank, Lessons from China's Economic Reform (dual pricing and corruption)
 - AGCL-Control-Documents plan/01, 03, 04, 05.1, 10; AGCL_Doctrinal_Foundations_and_Economic_Lineage.txt; 000 Rule S5
