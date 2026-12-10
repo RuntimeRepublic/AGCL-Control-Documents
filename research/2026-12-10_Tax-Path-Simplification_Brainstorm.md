@@ -415,3 +415,17 @@ Conflicts to resolve [?]:
 - [S] CE names (Question 26): CE0 Unaware, CE1 Sighting, CE2 Evidence, CE3 Contact, CE4 Counsel, CE5 Covenant, in every domain. Follow-up: update Episode 001 script (runtime-republic-videos, episodes/001-follow-the-dollar-home) to match.
 - [S] Weekly check-in numbers (Question 14): both. Quick in-app questions by default (data stays on the phone), plus an "ask my AI" button that sends a ready-made prompt to the player's own Claude or ChatGPT, only when the player chooses.
 - [S] Tithing (A8) for the game: "Tithing is general equity, defined by the direct imperatives in the Bible." Used for game purposes only; the doctrinal Ruling under 000 Rule S3 stays pending.
+- [S] Intro video board mapping:
+
+| Space | Point(s) |
+|---|---|
+| Register | 1 FairTax, 3 Constitutional money |
+| Prebate and State share | 2 Revenue sharing (FairTax shared with states) |
+| Fair draw | 7 No CBDC, public ledger |
+| Duty spend | 5.3 Enumerated Credit Act |
+| Opt in to node | 10 Health freedom |
+| Node report | 8 Jury reform |
+| Opt out pays debt | 5.2 Clawback, 9 Debt elimination |
+| Your R72 | 4 Social Security gold, 5.1 Power of 72 |
+| Bad actor card | 6 Labor sovereignty |
+| Election day | none (the frame) |
