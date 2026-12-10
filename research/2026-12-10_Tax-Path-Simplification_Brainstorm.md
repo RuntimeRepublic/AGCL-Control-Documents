@@ -85,6 +85,30 @@ Models: FinCEN Geographic Targeting Orders expire after 180 days unless renewed 
 6. Transition schedule for non-enumerated programs that lose automatic tax funding (expected top objection).
 7. Update Points 05.2, 07 and 09, and the Episode 004 scripts, once D3 to D6 are accepted.
 
+8. Borrowing order (open item 2) parked mid-question. Options on the table: (A) R72 first at half rate, then domestic market at full rate; (B) domestic market only, R72 a separate savings program; (C) R72 only in normal years, domestic market only in a declared emergency (formula raises, Congress confirms in 30 days).
+
+---
+
+## 5a. The Ultimate Game (idea log)
+
+Theme: work as a team, because your life, liberty and property are on the line. Election day is only passing one space on the board; the real game is governing between elections.
+
+Build order [S]: (1) team app, built into Liberty Cadence or Know Your Loop; (2) framing for the intro video and landing page; (3) maybe a printable board and card game for chapters and meetups.
+
+Sketch:
+
+- **Board = the tax path.** One loop: register, pool, fair draw, then enumerated / opted-in / opted-out, then R72. One lap = one four-month cycle, three laps a year (same clock as node reviews and rate resets).
+- **Teams = citizens.** Players cooperate, like county chapters. Each team holds three tokens: life, liberty, property.
+- **Election day = a board space.** Pass it, collect your opportunity, keep playing. The game is lost when teams quit after election day.
+- **Shared win:** outside debt at zero, Congress's budget shrunk, every team still holding its three tokens.
+- **Block cards:** the fair draw. Players opt in or out; opt-out blocks retire outside debt.
+- **Node cards:** a program with a named manager reports every lap. A failed node sends its blocks home.
+- **Congress cards:** when Congress does nothing, power shrinks. A missed deadline triggers the default cut.
+- **Bad-actor cards:** outside stress raises the inspection dial; it drops back unless confirmed.
+- **Gear up for real:** every space links to a real action (track a bill, attend a county meeting, file a 00L citizen trigger, check where your dollar went).
+
+Intro video hook candidate: "Election day isn't the finish line. It's one space on the board."
+
 ---
 
 ## 6. Red team / blue team
