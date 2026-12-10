@@ -109,6 +109,21 @@ Sketch:
 
 Intro video hook candidate: "Election day isn't the finish line. It's one space on the board."
 
+### Game in the first app (Know Your Loop iPhone app; working name Patriot One)
+
+[S] The game goes in the first app. Brainstorm, not decided:
+
+- **The loop is the lap.** "Know Your Loop" = one four-month lap of the tax path. The app name already fits the game.
+- **Weekly check-in makes your blocks.** The app's planned weekly tax-awareness questions estimate taxes paid that week; that estimate becomes the player's tax blocks for the week.
+- **Each lap (every four months):** node report cards; practice opt-in / opt-out (simulated standing choice); a Congress card scored by whether the player's officials answered (Great NBBF Tax Challenge); election day is one space.
+- **Teams:** team status and goal-based push notifications already planned. Start with the nationwide team (three members, FairTax focus).
+- **Real data costs or earns tokens:** e.g., a county property tax increase or a tax foreclosure on the Kansas tracker costs the team a property token; an official's on-record answer earns one back.
+- **Gear-up cards = real actions:** SaaCS alerts that open Claude with the text loaded; podcast episodes; door-hanger QR codes that start a new player on a topic (e.g., property taxes).
+- **Score real work, not party.** Points for actions completed and quiz-master progress, never for a candidate or party.
+- **Phases tied to adoption:** Phase 1 sandbox (simulated, labeled "under the AGCL"); Phase 2 real public data (USAspending.gov, county records); Phase 3 live once a public ledger exists.
+- **The app follows its own rules:** tax estimates stay on the device; no spending data sent to a server (Point 07 principle); never a gateway for employers (one class of taxpayer).
+- **Realist constraint:** no Mac and no Apple Developer enrollment yet (as of Nov 7, 2026). A web version on RuntimeRepublic.com (static site) could run the first lap while the iOS build waits.
+
 ---
 
 ## 6. Red team / blue team
