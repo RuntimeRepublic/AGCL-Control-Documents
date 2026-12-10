@@ -1,11 +1,11 @@
 000 — Scripture Chief Control
 American Gold Contract for Liberty (AGCL)
 Status: Adopted
-Version: 0.2
-Date: 2026-11-18
-Adopted: 2026-11-18, by the founder
-Effective: 2026-11-25 (after the 7-day notice interval)
-Supersedes: 0.1 (2026-11-15)
+Version: 0.3 (proposed in AMD-004; 0.2 remains in force until adopted)
+Date: 2026-12-10
+Adopted: pending (merge of AMD-004 by the founder)
+Effective: 7 days after adoption (Rule J6)
+Supersedes: 0.2 (2026-11-18)
 Scope: All AGCL Controls, Points, doctrine documents, lessons, and rulings
 
 
@@ -170,6 +170,7 @@ This Control governs:
 - All AGCL Controls (00A–00M) and Points
 - The Doctrinal Foundations document
 - All lessons and Rulings
+- Appendix A (Biblical Economics from the Ground Up)
 
 
 X. DECLARATION
@@ -199,3 +200,75 @@ Debt obligations: no change.
 Downstream documents: Runtime-Republic-Training CONTROL 09, rule 9 ("Scripture is quoted from the King James Version") should be updated to match Rule S1 after adoption. NBBF and NBEF restate this system separately.
 
 Prior version (Rule J2): Version 0.1 (2026-11-15) is preserved unchanged in this repository's history.
+
+
+Amendment 0.3 — Appendix A, Biblical Economics from the Ground Up (AMD-004)
+Proposed: 2026-12-10, by pull request, for the founder's review.
+See amendments/2026-12-10_AMD-004_000-Appendix-A-Biblical-Economics.md.
+
+
+XII. APPENDIX A — BIBLICAL ECONOMICS FROM THE GROUND UP
+
+Founder's statement: Stopping the drift is the first sign of repentance.
+Drift is the first enemy of liberty (Section I). Repentance is shown by works (Acts 26:20, "do works meet for repentance"). Class: Principle.
+
+The rules are built from the ground up. Each rests on the one before it.
+Each link is classified under Rule S6 and names its counter-text.
+
+A1 — Work if you can.
+"If any would not work, neither should he eat" (2 Thessalonians 3:6-15, whole passage; verse 10).
+Class: Command.
+Counter-text: those who cannot work are cared for (1 Timothy 5:3-16; Leviticus 19:9-10). The command is to the one who "would not," not the one who cannot. Even gleaning required the poor to work.
+
+A2 — Feed yourself; do not be a burden.
+"Work with your own hands... that ye may have lack of nothing" (1 Thessalonians 4:11-12). Paul worked "that we might not be chargeable to any of you" (2 Thessalonians 3:8).
+Class: Command.
+Counter-text: those who preach may live of the gospel (1 Corinthians 9:14); Paul chose not to use that right (9:15).
+
+A3 — Provide for your family.
+"If any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel" (1 Timothy 5:8).
+Class: Principle.
+Counter-text: none found that permits neglect of one's household.
+Agrees with Rule S2 (family first) and the Master Framework Budget Priority Order.
+
+A4 — Deal honestly and owe no one.
+Just weights and measures (Leviticus 19:35-36; Proverbs 11:1). Class: Command.
+"Owe no man any thing, but to love one another" (Romans 13:8). Class: Command.
+"The borrower is servant to the lender" (Proverbs 22:7). Class: Principle.
+Counter-text: lending to a poor brother is commanded (Deuteronomy 15:7-8), so lending is not sin; the warning is on the borrower's position. "The wicked borroweth, and payeth not again" (Psalm 37:21): a debt owed is paid.
+
+A5 — Save.
+The ant "provideth her meat in the summer" (Proverbs 6:6-8). Class: Principle.
+Joseph stored grain in seven years of plenty for seven years of famine (Genesis 41, whole story). Class: Precedent.
+Counter-text: the rich fool stored up for himself and was "not rich toward God" (Luke 12:16-21); treasure laid up on earth (Matthew 6:19-21). Saving to give and to endure is commanded; hoarding is condemned.
+
+A6 — Give from what you have.
+"Let him labour, working with his hands the thing which is good, that he may have to give to him that needeth" (Ephesians 4:28). Class: Command.
+Giving is "according to that a man hath, and not according to that he hath not," "not that other men be eased, and ye burdened" (2 Corinthians 8:12-13). Class: Principle.
+Founder's statement: a person feeds himself first; giving follows once he is in a position to help others.
+Counter-text: the widow's two mites (Mark 12:41-44) honors giving from poverty. It praises the gift; it does not command it.
+
+A7 — Care in order: family first, then church.
+"If any man or woman that believeth have widows, let them relieve them, and let not the church be charged" (1 Timothy 5:16). Class: Command.
+"Pure religion... To visit the fatherless and widows in their affliction" (James 1:27). Class: Principle.
+Counter-text: none found that assigns this care first to civil government.
+
+A8 — Honor God with firstfruits.
+"Honour the LORD with thy substance, and with the firstfruits of all thine increase" (Proverbs 3:9). Class: Command.
+Founder's statement: tithing is a matter of general equity (Westminster Confession 19.4), defined by the direct imperatives in the Bible, such as "feed yourself."
+Status: PENDING a Ruling under Rule S3. Christians dispute whether a fixed tenth binds under the New Covenant.
+Counter-texts to weigh in the Ruling: Jesus affirmed tithing for those under the law, "these ought ye to have done" (Matthew 23:23); Abraham's tenth before the law (Genesis 14:20; Hebrews 7:1-10); giving "as he purposeth in his heart" (2 Corinthians 9:7).
+
+A9 — Render to Caesar only what is Caesar's.
+"Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's" (Matthew 22:15-22, whole story). Class: Command.
+A king who takes "the tenth of your seed" and "the tenth of your sheep" makes the people "his servants" (1 Samuel 8, whole story; verses 15-17). Class: Precedent (warning).
+Counter-text: "For this cause pay ye tribute also" (Romans 13:6-7). Tribute is owed for the function actually performed (00K Rule K8).
+
+A10 — Debts end.
+Release at the end of every seven years (Deuteronomy 15:1-2); the jubilee (Leviticus 25, whole chapter). Class: Command to Israel; applied to modern public debt by general equity (Rule S4). Class as applied: Analogy.
+Counter-text: Psalm 37:21 (debts are paid). Release is a set term agreed in advance, not repudiation. Agrees with 00E: debt must die.
+
+A11 — The servant principle.
+"The borrower is servant to the lender" (Proverbs 22:7). Class: Principle; applied to government by Analogy.
+Under the AGCL, Treasury borrows first from citizens' R72 accounts (Points 05.1 and 09). Government becomes the borrower; citizens become the lenders. The design makes government the servant of the citizens.
+Modern design: the half-rate, four-month reset and 50-year term are engineering choices, not Scripture.
