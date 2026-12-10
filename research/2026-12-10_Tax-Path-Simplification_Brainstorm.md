@@ -392,3 +392,4 @@ Conflicts to resolve [?]:
 - [S] The nation's goal is to replace taxes with interest on savings. Existing tie: Point 05.1 already sends 25% of R72 bank-lending returns to federal, state and local governments.
 - [C] Scale rule: fund needed = yearly spending ÷ yield. Example: $1 trillion a year at a 4% yield needs a $25 trillion fund. Precedents to cite as witnesses: Alaska Permanent Fund; Norway's sovereign fund and its spending rule.
 - Supersedes D6 (domestic borrowing allowed). D4 (opt-out blocks become loans to Treasury) needs rework: open whether existing debt is refinanced into R72 once or paid down directly.
+- [S] Existing debt: opt-out blocks pay it down directly, and R72 holders may buy out foreign-held bonds as they mature. No new debt is issued either way.
