@@ -414,3 +414,4 @@ Conflicts to resolve [?]:
 - [S] Scoreboards (Question 22): two. Drift (reality) and Action (covenant), with Action shown by domain: family, church, state. The earlier Contact / Association split is absorbed into the domains.
 - [S] CE names (Question 26): CE0 Unaware, CE1 Sighting, CE2 Evidence, CE3 Contact, CE4 Counsel, CE5 Covenant, in every domain. Follow-up: update Episode 001 script (runtime-republic-videos, episodes/001-follow-the-dollar-home) to match.
 - [S] Weekly check-in numbers (Question 14): both. Quick in-app questions by default (data stays on the phone), plus an "ask my AI" button that sends a ready-made prompt to the player's own Claude or ChatGPT, only when the player chooses.
+- [S] Tithing (A8) for the game: "Tithing is general equity, defined by the direct imperatives in the Bible." Used for game purposes only; the doctrinal Ruling under 000 Rule S3 stays pending.
