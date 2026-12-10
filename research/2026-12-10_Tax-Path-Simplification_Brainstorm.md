@@ -253,3 +253,22 @@ Draft point values (not decided):
 - Election day scores nothing.
 
 Open: streak rule (Question 21); two or three scoreboards (Question 22); point values. Loop label decided: The Three Cs [S].
+
+## 10. CE ladders for family, church and state (brainstorm)
+
+[S] Family and church need CE levels like government. Same rungs, same principle, different domains. Draft below uses the Three Cs for CE3–CE5 (rename of CE4 "Communication" and CE5 "First Contact Initiated" not yet decided).
+
+| Level | Family | Church | State |
+|---|---|---|---|
+| CE0 Unaware | No budget; don't know where the money goes | Don't know the church budget | Don't know who taxes you |
+| CE1 Sighting | Start the weekly check-in; notice spending and taxes | Notice your giving and read the annual report | Notice who is taxing you |
+| CE2 Evidence | Receipts and bank export; real numbers | See the actual budget and financial statements | Tax traced and proven, not opinion |
+| CE3 Contact | Each budget line has a household member who answers for it | Know who answers: treasurer, elders, deacons or finance committee | Know the official who answers for it |
+| CE4 Counsel | Family meeting: everyone heard, questions answered | Question asked, answer given by church leaders | Message sent, reply received |
+| CE5 Covenant | Written family budget agreed by the household before God | Budget or covenant adopted the way the church's own polity provides, signed by members | Civil covenant: charter or law, drafted with citizens in the open |
+
+Guardrails:
+- Sphere sovereignty: the game never lets one sphere govern another. The state ladder never reaches into family or church records.
+- Family and church numbers stay inside the family or church. The team sees only the CE level, never dollar amounts (same rule as the Episode 001 team packet).
+- Church polity varies (congregational, elder-led, hierarchical). CE5 follows the church's own rules for adopting a budget or covenant.
+- Pair rule applies in every domain: two household members, two church members, or two citizens reaching the same rung.
