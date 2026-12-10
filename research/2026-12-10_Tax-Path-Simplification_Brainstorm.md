@@ -165,6 +165,9 @@ Intro video hook candidate: "Election day isn't the finish line. It's one space 
   - [S] "Politics is the art of association." Matches Johannes Althusius, *Politica* (1603), who defined politics as the art of associating people to establish, cultivate and conserve social life. Not yet in AGCL_Doctrinal_Foundations; candidate addition beside the Huguenot covenant treatise already cited there.
   - Federal = from Latin *foedus*, covenant. A team is a covenant; chapters joining together is federation.
   - Points are earned only by covenants kept together, witnessed by call sign, never real name.
-  - [S] Only continual growth earns Action points. Holding steady earns nothing; a broken covenant simply means no growth. Growth candidates: a CE rung climbed on a budget, a new budget brought to CE1, a new party joining a covenant, two teams federating. Streak rule open.
+  - [S] Only continual growth earns Action points. Holding steady earns nothing; a broken covenant simply means no growth. Growth candidates (each must keep the two-way path below): a CE rung climbed on a budget, a new budget brought to CE1, a new party joining a covenant, two teams federating. Streak rule open.
 - **Player ladder for Action:** Civic Encounters scale per budget, CE0 Unaware, CE1 Sighting, CE2 Physical Evidence, CE3 Contact, CE4 Communication, CE5 First Contact Initiated (from Episode 001, CE0 added).
 - Climbing the ladder never makes a dollar clean; only a change in the system does. Drift and Action are kept separate so effort can't hide reality.
+- [S] A covenant must maintain a complete communication path, two ways, not one. A one-way message is an open loop and earns nothing; a sent message plus a reply closes the loop. If either side stops answering, the covenant lapses (time limit open).
+- Effect on the CE ladder: CE4 (a message sent) earns no covenant points until the official replies. An official who never replies leaves a visible open loop on the team record (00B signal).
+- Open: three scores (Drift, Contact, Association) vs. two (Drift, Action with two tracks) [Question 22]; streak rule [Question 21].
