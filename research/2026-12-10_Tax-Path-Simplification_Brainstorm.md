@@ -370,3 +370,7 @@ Tax decay math [C], if .025 means 2.5% of the rate per quarter: after 1 year 90.
 
 Runtime = the clocks that run without anyone acting: weekly check-in and 7-day loop lapse; quarterly tax decay; four-month node review and rate reset; yearly default cut; 50-year debt limit. Ties: 00A (authority with a timer), 00E (debt dies), 00I (remedy automatic), Appendix A4 and A10.
 - [S] Decay step changed to 0.25 percentage points per quarter (1 point a year). [C] 10% tax reaches zero in 40 quarters = 10 years without a vote; a 23% tax loses 1 point a year (about 4% of revenue). Earlier 0.025 setting judged too small to pressure Congress.
+- [S] No new debt is allowed. The Treasury blockchain ledger includes tariffs; tariffs are the sinking fund. The sinking fund must always exceed the budget.
+- [S] New issue: tariffs must automatically be enumerated spending only.
+- Conflicts to resolve [?]: (a) "no new debt" vs. D6 (domestic borrowing allowed) and AMD-004 A11 (Treasury borrows from R72 accounts); (b) Point 02 currently puts tariff revenue in the state/local sharing pool; (c) Point 06's 50% tariff on offshore labor would also flow to the sinking fund.
+- Scale [V]: net customs duties were about $173 billion in FY2026, down 11% from $195 billion in FY2025, after about $145 billion in refunds; debt-service outlays were a record $1.36 trillion; deficit nearly $2 trillion. Tariff revenue is volatile: in May–September 2026 refunds exceeded collections. A sinking fund that must exceed the budget cannot rest on tariffs alone at today's scale.
