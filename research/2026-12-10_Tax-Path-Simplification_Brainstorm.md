@@ -122,6 +122,7 @@ Intro video hook candidate: "Election day isn't the finish line. It's one space 
 - **Score real work, not party.** Points for actions completed and quiz-master progress, never for a candidate or party.
 - **Phases tied to adoption:** Phase 1 sandbox (simulated, labeled "under the AGCL"); Phase 2 real public data (USAspending.gov, county records); Phase 3 live once a public ledger exists.
 - **The app follows its own rules:** tax estimates stay on the device; no spending data sent to a server (Point 07 principle); never a gateway for employers (one class of taxpayer).
+- **Build order [S]:** (1) weekly check-in that turns taxes into blocks; (2) team board with life, liberty and property tokens over one lap; (3) gear-up cards (real actions).
 - **Realist constraint:** no Mac and no Apple Developer enrollment yet (as of Nov 7, 2026). A web version on RuntimeRepublic.com (static site) could run the first lap while the iOS build waits.
 
 ---
