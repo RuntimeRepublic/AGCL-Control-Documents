@@ -1,0 +1,213 @@
+# Brainstorm: Simplifying the Tax Path and Putting Congress in Austerity Mode
+
+Status: BRAINSTORM, DRAFT. Not accepted. James Hodges is the sole acceptance authority.
+Date: 2026-12-10 (America/Chicago)
+Origin: Claude (Opus 5.5), chat session with James Hodges (AGCL Points Introduction brainstorm thread)
+Relates to: Point 01 (H.R. 25), Point 02 (Revenue Sharing), Point 03 (Constitutional Money), Point 05.1 (Power of 72), Point 05.2 (Clawback), Point 05.3 (Enumerated Credit Act), Point 07 (No CBDC), Point 09 (National Debt), Controls 00A, 00B, 00C, 00D, 00E, 00F, 00G, 00H, 00K, 00L
+Evidence labels: [V] documented, [C] calculated, [E] estimate, [S] stated, [?] unknown, UNVERIFIED
+
+All ideas here are AGCL proposals, not current law.
+
+---
+
+## 0. Why this brainstorm exists
+
+Drawing the path a tax dollar follows through the current plan text showed four gaps:
+
+1. **Order of the cuts.** Point 02 takes a fixed state share and Point 05.1 credits 5–25% to R72. Neither says which comes first or what the percentage is taken from. [?]
+2. **Opted-out dollars go three places.** Point 05.2 sends them to debt retirement or goods-only charity. Point 07 sends 75% to debt and 25% to the Sinking Liberty Fund. Episode 004 scripts send all of it to R72. [V, conflict]
+3. **No rule for a failed node.** Episode 004 says the dollar "comes home." No plan file says so. [V, gap]
+4. **Two R72 inflows.** Point 05.1 (auto-credit) and Point 09 (unspent revenue). [V]
+
+Episode 004 scripts also still say "chance." House style is now "opportunity." [V]
+
+---
+
+## 1. Design theme: when Congress does nothing, power shrinks
+
+Every default in this draft favors the taxpayer. Missing a deadline cuts the budget. Failing to confirm a raised inspection level drops it. Silence never grows government (00H: "Silence does not imply permission").
+
+Candidate frame for the 10-point introduction video.
+
+---
+
+## 2. Decisions so far
+
+| # | Decision | Status |
+|---|---|---|
+| D1 | One rule: tax dollars fund enumerated powers only. Paying the debt is enumerated (U.S. Const. Art. I §8 cl. 1). | [S] chosen |
+| D2 | Default cut: if Congress misses the enumerated budget deadline (fiscal year starts Oct. 1, 31 U.S.C. §1102), the budget becomes last year's minus a set %. No shutdown. | [S] chosen; % and floor open |
+| D3 | Opt-in only: tax dollars move in blocks drawn at random (fair draw). A block may not move to a Non-Enumerated Spending item unless its owner opted in to that item. | [S] chosen |
+| D4 | Opt-out blocks retire debt held outside R72 accounts. Each becomes a loan in the owner's R72 account, earning half the market rate, principal repaid in 50 years or less (00E). | [S] chosen |
+| D5 | Rate = half of a published market average, reset every four months (same clock as node reviews). Benchmark: 10-year Treasury yield (Federal Reserve H.15), averaged over the prior four months. Fallback: Moody's Aaa corporate average if the Treasury market becomes too thin. | [S] chosen; fallback may be moot under D6 |
+| D6 | Foreign borrowing banned. Domestic borrowing allowed (citizens and American-owned entities, look-through ownership test as in Point 05.1). Existing foreign-held debt paid in full at maturity, never defaulted (14th Amendment §4). | [S] chosen; borrowing order open |
+| D7 | Privacy inside, inspection at the border. Domestic transactions are never inspected. Money is inspected only at the conversion window between a domestic and an international dollar (USDD / USDI). | [S] leaning; one vs. two currencies open |
+| D8 | Inspection levels at the window rise with measured stress from outside bad actors. A formula raises the level; it drops back unless Congress confirms by roll-call within 30 days. Any raised level expires after four months unless re-proven (00A). | [S] provisional |
+
+---
+
+## 3. Inspection levels (draft for D8)
+
+| Level | When | What is inspected |
+|---|---|---|
+| 1 Normal | Default | Amount only below a threshold; identity above it |
+| 2 Elevated | Published trigger hit | Identity and amount on every conversion |
+| 3 Severe | Published trigger hit | Identity, amount and purpose; volume limits on USDI to USDD |
+| 4 Named actor | Proven case on the public ledger | One country or entity blocked; everyone else stays at their level |
+
+Triggers (measured and published): conversion volume a set % above its four-month average; a USDI discount in outside markets; proven evasion cases on the public ledger; a congressional declaration of war (Art. I §8 cl. 11).
+
+Citizen floor: domestic transactions never inspected; citizens' own crossings never above Level 2; zero cost to citizens (00K Rule K5); records deleted on a fixed schedule; any citizen may challenge a level (00L).
+
+Models: FinCEN Geographic Targeting Orders expire after 180 days unless renewed (31 U.S.C. §5326) [V]. The 2002–2011 color-coded terror alert system was replaced because its levels were vague and seldom lowered [V]; measured triggers avoid that.
+
+---
+
+## 4. Supporting facts
+
+- Total federal debt $40.2 trillion; debt held by the public $32.4 trillion (Sept. 30, 2026). GAO-27-108795. [V]
+- Domestic holdings of federal debt $22 trillion at end of Dec. 2025 (Peter G. Peterson Foundation). [V]
+- Average interest rate on marketable debt 3.443% (July 2026, Joint Economic Committee). [V]
+- Halving that rate on $32.4 trillion saves roughly $550 billion a year, if all of it converts and rates hold. [C, rough]
+- Border search exception: United States v. Ramsey, 431 U.S. 606 (1977). [V]
+- Currency over $10,000 crossing the border must be reported: 31 U.S.C. §5316. [V]
+- Congress may "coin Money, regulate the Value thereof, and of foreign Coin": Art. I §8 cl. 5. [V]
+
+---
+
+## 5. Open items
+
+1. Size and floor of the default cut (D2).
+2. Borrowing order: R72 first at half rate, then the domestic market; or other (D6).
+3. One currency with holder rules, or two currencies (USDD / USDI) at 1:1 with one window (D7).
+4. Gold conversion of R72 accounts vs. Point 05.1's permanent principal rule; physical gold coverage (00F).
+5. Whether the Federal Reserve may hold Treasuries at all (Point 03).
+6. Transition schedule for non-enumerated programs that lose automatic tax funding (expected top objection).
+7. Update Points 05.2, 07 and 09, and the Episode 004 scripts, once D3 to D6 are accepted.
+
+8. Borrowing order (open item 2) parked mid-question. Options on the table: (A) R72 first at half rate, then domestic market at full rate; (B) domestic market only, R72 a separate savings program; (C) R72 only in normal years, domestic market only in a declared emergency (formula raises, Congress confirms in 30 days).
+
+---
+
+## 5a. The Ultimate Game (idea log)
+
+Theme: work as a team, because your life, liberty and property are on the line. Election day is only passing one space on the board; the real game is governing between elections.
+
+Build order [S]: (1) team app, built into Liberty Cadence or Know Your Loop; (2) framing for the intro video and landing page; (3) maybe a printable board and card game for chapters and meetups.
+
+Sketch:
+
+- **Board = the tax path.** One loop: register, pool, fair draw, then enumerated / opted-in / opted-out, then R72. One lap = one four-month cycle, three laps a year (same clock as node reviews and rate resets).
+- **Teams = citizens.** Players cooperate, like county chapters. Each team holds three tokens: life, liberty, property.
+- **Election day = a board space.** Pass it, collect your opportunity, keep playing. The game is lost when teams quit after election day.
+- **Shared win:** outside debt at zero, Congress's budget shrunk, every team still holding its three tokens.
+- **Block cards:** the fair draw. Players opt in or out; opt-out blocks retire outside debt.
+- **Node cards:** a program with a named manager reports every lap. A failed node sends its blocks home.
+- **Congress cards:** when Congress does nothing, power shrinks. A missed deadline triggers the default cut.
+- **Bad-actor cards:** outside stress raises the inspection dial; it drops back unless confirmed.
+- **Gear up for real:** every space links to a real action (track a bill, attend a county meeting, file a 00L citizen trigger, check where your dollar went).
+
+Intro video hook candidate: "Election day isn't the finish line. It's one space on the board."
+
+### Game in the first app (Know Your Loop iPhone app; working name Patriot One)
+
+[S] The game goes in the first app. Brainstorm, not decided:
+
+- **The loop is the lap.** "Know Your Loop" = one four-month lap of the tax path. The app name already fits the game.
+- **Weekly check-in makes your blocks.** The app's planned weekly tax-awareness questions estimate taxes paid that week; that estimate becomes the player's tax blocks for the week.
+- **Each lap (every four months):** node report cards; practice opt-in / opt-out (simulated standing choice); a Congress card scored by whether the player's officials answered (Great NBBF Tax Challenge); election day is one space.
+- **Teams:** team status and goal-based push notifications already planned. Start with the nationwide team (three members, FairTax focus).
+- **Real data costs or earns tokens:** e.g., a county property tax increase or a tax foreclosure on the Kansas tracker costs the team a property token; an official's on-record answer earns one back.
+- **Gear-up cards = real actions:** SaaCS alerts that open Claude with the text loaded; podcast episodes; door-hanger QR codes that start a new player on a topic (e.g., property taxes).
+- **Score real work, not party.** Points for actions completed and quiz-master progress, never for a candidate or party.
+- **Phases tied to adoption:** Phase 1 sandbox (simulated, labeled "under the AGCL"); Phase 2 real public data (USAspending.gov, county records); Phase 3 live once a public ledger exists.
+- **The app follows its own rules:** tax estimates stay on the device; no spending data sent to a server (Point 07 principle); never a gateway for employers (one class of taxpayer).
+- **Build order [S]:** (1) weekly check-in that turns taxes into blocks; (2) team board with life, liberty and property tokens over one lap; (3) gear-up cards (real actions).
+- **Realist constraint:** no Mac and no Apple Developer enrollment yet (as of Nov 7, 2026). A web version on RuntimeRepublic.com (static site) could run the first lap while the iOS build waits.
+
+---
+
+## 6. Red team / blue team
+
+- Red: "Debt crisis over" overstates it. The debt changes owners and gets a deadline; principal is still owed. Blue: foreign and Fed creditors are paid off, interest is halved, and every debt has an end date. Video line: "The debt doesn't vanish. It comes home, with a deadline."
+- Red: banning foreign buyers raises borrowing costs during transition and invites retaliation. Blue: domestic demand is already $22 trillion; foreign holders are paid in full, not defaulted.
+- Red: half the market rate shortchanges the taxpayer. Blue: it replaces money the taxpayer would otherwise lose to Congress entirely, and it is first in line for repayment.
+- Red: two currencies breed black markets (Cuba CUC/CUP, merged 2021) and need capital controls. Blue: a fixed 1:1 rate removes most arbitrage, and inspection stays at the border only.
+- Red: an adversary could flood the window to force Level 3. Blue: Level 4 targets named actors; raised levels expire unless Congress confirms.
+
+---
+
+## 7. Control check (whole draft)
+
+- Enumerates and limits government power: yes. Spending limited to enumerated powers; defaults shrink authority; borrowing time-bound and domestic.
+- Protects life, liberty and property: yes, if the citizen floor in Section 3 holds. Taxpayer keeps title to opt-out dollars; domestic privacy preserved; existing creditors paid in full.
+
+---
+
+## 8. Game scoring (idea log)
+
+[S] A win is 100% of taxes passing all control documents. The score is tied to the weekly budget and shows what share of property is lost to drift.
+
+- **A dollar is clean or drift.** A tax dollar is clean only if it passes all 14 controls (000, 00A–00M) both when it is taken (the tax) and when it is spent (the path). Failing any one control makes it drift.
+- **Clean rate** = clean tax dollars ÷ total taxes paid this week. **Win = 100%.**
+- **Drift rate** = 100% − clean rate (share of taxes lost to drift).
+- **Drift load** = drift dollars ÷ weekly household budget (share of the family's whole budget lost to drift).
+- **Top drift cause:** the control failed most often this week; it points the team's gear-up cards at the biggest leak (weekly PDCA).
+- **Team score** = team clean dollars ÷ team taxes. Players separately score real actions (Question 16, option C direction).
+- Example (sample family, fictional): weekly budget $1,500, taxes $350. If $210 is clean: clean rate 60%, drift $140 = 40% of taxes = 9.3% of the budget. [C]
+- Per-dollar control check for today's taxes is not done yet. No current-law score is claimed. [?]
+
+### Two point systems [S]
+
+- **Drift points: measured by reality.** Real data only, no self-reported credit (00B). Clean rate, drift rate and drift load. A dollar whose path can't be seen counts as drift (00G) [S, Question 17 answer A].
+- **Action points: measured by association and covenant.**
+  - [S] Covenant = witness and agreement: two or more people agreeing together with God (Matthew 18:19–20; Deuteronomy 19:15). A solo pledge is not a covenant.
+  - [S] "Politics is the art of association." Matches Johannes Althusius, *Politica* (1603), who defined politics as the art of associating people to establish, cultivate and conserve social life. Not yet in AGCL_Doctrinal_Foundations; candidate addition beside the Huguenot covenant treatise already cited there.
+  - Federal = from Latin *foedus*, covenant. A team is a covenant; chapters joining together is federation.
+  - Points are earned only by covenants kept together, witnessed by call sign, never real name.
+  - [S] Only continual growth earns Action points. Holding steady earns nothing; a broken covenant simply means no growth. Growth candidates (each must keep the two-way path below): a CE rung climbed on a budget, a new budget brought to CE1, a new party joining a covenant, two teams federating. Streak rule open.
+- **Player ladder for Action:** Civic Encounters scale per budget, CE0 Unaware, CE1 Sighting, CE2 Physical Evidence, CE3 Contact, CE4 Communication, CE5 First Contact Initiated (from Episode 001, CE0 added).
+- Climbing the ladder never makes a dollar clean; only a change in the system does. Drift and Action are kept separate so effort can't hide reality.
+- [S] A covenant must maintain a complete communication path, two ways, not one. A one-way message is an open loop and earns nothing; a sent message plus a reply closes the loop. If either side stops answering, the covenant lapses after 7 days, checked at the Saturday weekly close [S].
+- Effect on the CE ladder: CE4 (a message sent) earns no covenant points until the official replies. An official who never replies leaves a visible open loop on the team record (00B signal).
+- Open: three scores (Drift, Contact, Association) vs. two (Drift, Action with two tracks) [Question 22]; streak rule [Question 21].
+- Realist note: many offices take longer than a week to answer. The open loop is the signal; a lapsed loop can be renewed once the office replies.
+
+### Perfect score: control tests per lap
+
+A perfect lap = all 14 controls pass at the end of the lap, plus all three tokens (life, liberty, property) held. Three laps a year; a four-year term = 12 laps; a perfect term = 12 perfect laps (168 control passes) with all tokens held.
+
+| Control | Ideal | Board test at end of lap |
+|---|---|---|
+| 000 Scripture | Caesar gets only Caesar's | Every rule cites its source; only enumerated items took blocks without opt-in |
+| 00A Authority | A tool with a timer | Nothing outlived its timer |
+| 00B Signal | Reality isn't bent to fit authority | Node reports show real results, no edited numbers |
+| 00C Property | Ownership comes first | Every block had an owner and moved only with title |
+| 00D Exit | No consent without exit | Every player could leave any opt-in at lap end |
+| 00E Debt | Debt has to die | Every debt has an end date; the debt shrank this lap |
+| 00F Stress | Fail safely | A bad-actor card hit; the board bent without breaking |
+| 00G Ledger | Governed only by what you can see | Every block's path is visible |
+| 00H Constitution | Silence isn't permission | No power used outside the enumerated list |
+| 00I Remedy | Remedy is automatic | Every failure triggered its fix |
+| 00J Version | No change without a record | Every rule change logged with a version |
+| 00K Border | Border held | Window held; no citizen inspected above Level 2 |
+| 00L Citizen trigger | Every citizen can pull it | Every citizen trigger opened a case |
+| 00M Interposition | The founders' sequence | No step skipped before action |
+
+### Three-score proposal (Question 22, open)
+
+Two contacts: citizens with government, and citizens with citizens.
+
+| Score | Measures | Earned by |
+|---|---|---|
+| Drift | The system (reality) | Real data only; win = 100% clean |
+| Contact | Citizens with government | Growth up the CE ladder per budget, closed loops only |
+| Association | Citizens with citizens | Growth in covenants: new parties, new teams, federations |
+
+CE5 is where Contact and Association meet (citizens and officials writing a bill together). Options: (A) three separate scores; (B) two scores, Action with two tracks; (C) three scores plus a CE5 badge.
+
+### Open game questions
+
+- Question 14: where the weekly check-in gets its numbers (app questions, user's own AI, or both).
+- Question 21: streak rule for growth laps.
+- Question 22: three scores or two.
