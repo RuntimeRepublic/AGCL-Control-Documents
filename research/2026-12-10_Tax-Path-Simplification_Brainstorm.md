@@ -429,3 +429,4 @@ Conflicts to resolve [?]:
 | Your R72 | 4 Social Security gold, 5.1 Power of 72 |
 | Bad actor card | 6 Labor sovereignty |
 | Election day | none (the frame) |
+- [S] Failed node blocks (and opt-out blocks): one rule. Every dollar not spent on an enumerated duty or on a node that delivered goes to pay down the existing debt until it is gone, then home to the owners' R72 accounts. Episode 004 scripts need this change ("comes home" becomes "pays off the debt, then comes home").
