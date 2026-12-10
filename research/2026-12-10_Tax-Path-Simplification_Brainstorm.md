@@ -141,3 +141,18 @@ Intro video hook candidate: "Election day isn't the finish line. It's one space 
 
 - Enumerates and limits government power: yes. Spending limited to enumerated powers; defaults shrink authority; borrowing time-bound and domestic.
 - Protects life, liberty and property: yes, if the citizen floor in Section 3 holds. Taxpayer keeps title to opt-out dollars; domestic privacy preserved; existing creditors paid in full.
+
+---
+
+## 8. Game scoring (idea log)
+
+[S] A win is 100% of taxes passing all control documents. The score is tied to the weekly budget and shows what share of property is lost to drift.
+
+- **A dollar is clean or drift.** A tax dollar is clean only if it passes all 14 controls (000, 00A–00M) both when it is taken (the tax) and when it is spent (the path). Failing any one control makes it drift.
+- **Clean rate** = clean tax dollars ÷ total taxes paid this week. **Win = 100%.**
+- **Drift rate** = 100% − clean rate (share of taxes lost to drift).
+- **Drift load** = drift dollars ÷ weekly household budget (share of the family's whole budget lost to drift).
+- **Top drift cause:** the control failed most often this week; it points the team's gear-up cards at the biggest leak (weekly PDCA).
+- **Team score** = team clean dollars ÷ team taxes. Players separately score real actions (Question 16, option C direction).
+- Example (sample family, fictional): weekly budget $1,500, taxes $350. If $210 is clean: clean rate 60%, drift $140 = 40% of taxes = 9.3% of the budget. [C]
+- Per-dollar control check for today's taxes is not done yet. No current-law score is claimed. [?]
