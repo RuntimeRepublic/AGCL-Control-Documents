@@ -225,7 +225,7 @@ CE5 is where Contact and Association meet (citizens and officials writing a bill
 
 ### Scoreboard 2: Action (measured by covenant)
 
-[S] Covenant loop: Contact (one way) → Negotiate (two ways) → Covenant (loop closed, written). Same principle in three domains: family (family covenant, written budget), church (church covenant, signed by members), state (civil covenant, charter or law). Label not yet chosen (Covenant Loop / Three Cs / Closed Loop).
+[S] **The Three Cs:** Contact (one way) → Counsel (two ways) → Covenant (loop closed, written). Same principle in three domains: family (family covenant, written budget), church (church covenant, signed by members), state (civil covenant, charter or law).
 
 Rules:
 - A covenant needs two or more people agreeing together with God, witnessed (call signs only).
@@ -237,7 +237,7 @@ Draft point values (not decided):
 | Growth event | Points |
 |---|---|
 | Open a new contact (one way) | 1 |
-| Reach two-way negotiation | 2 |
+| Reach two-way counsel | 2 |
 | Close a covenant (written) | 3 |
 | A new party joins a covenant | 1 |
 | Two teams federate by covenant | 3 |
@@ -250,4 +250,4 @@ Draft point values (not decided):
 - Term (12 laps): perfect term = 12 perfect laps.
 - Election day scores nothing.
 
-Open: streak rule (Question 21); two or three scoreboards (Question 22); point values; loop label (Question 24).
+Open: streak rule (Question 21); two or three scoreboards (Question 22); point values. Loop label decided: The Three Cs [S].
