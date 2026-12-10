@@ -156,3 +156,12 @@ Intro video hook candidate: "Election day isn't the finish line. It's one space 
 - **Team score** = team clean dollars ÷ team taxes. Players separately score real actions (Question 16, option C direction).
 - Example (sample family, fictional): weekly budget $1,500, taxes $350. If $210 is clean: clean rate 60%, drift $140 = 40% of taxes = 9.3% of the budget. [C]
 - Per-dollar control check for today's taxes is not done yet. No current-law score is claimed. [?]
+
+### Two point systems [S]
+
+- **Drift points: measured by reality.** Real data only, no self-reported credit (00B). Clean rate, drift rate and drift load. A dollar whose path can't be seen counts as drift (00G) [S, Question 17 answer A].
+- **Action points: measured by association and covenant.**
+  - Covenant: a player declares a commitment before the lap starts (e.g., reach CE4 on the county budget) and earns points only when it is kept.
+  - Association: work counts when it is done with the team and witnessed by teammates. Candidate rule: two witnesses (Deuteronomy 19:15), by call sign, never real name.
+- **Player ladder for Action:** Civic Encounters scale per budget, CE0 Unaware, CE1 Sighting, CE2 Physical Evidence, CE3 Contact, CE4 Communication, CE5 First Contact Initiated (from Episode 001, CE0 added).
+- Climbing the ladder never makes a dollar clean; only a change in the system does. Drift and Action are kept separate so effort can't hide reality.
