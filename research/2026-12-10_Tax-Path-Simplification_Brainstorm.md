@@ -171,3 +171,43 @@ Intro video hook candidate: "Election day isn't the finish line. It's one space 
 - [S] A covenant must maintain a complete communication path, two ways, not one. A one-way message is an open loop and earns nothing; a sent message plus a reply closes the loop. If either side stops answering, the covenant lapses after 7 days, checked at the Saturday weekly close [S].
 - Effect on the CE ladder: CE4 (a message sent) earns no covenant points until the official replies. An official who never replies leaves a visible open loop on the team record (00B signal).
 - Open: three scores (Drift, Contact, Association) vs. two (Drift, Action with two tracks) [Question 22]; streak rule [Question 21].
+- Realist note: many offices take longer than a week to answer. The open loop is the signal; a lapsed loop can be renewed once the office replies.
+
+### Perfect score: control tests per lap
+
+A perfect lap = all 14 controls pass at the end of the lap, plus all three tokens (life, liberty, property) held. Three laps a year; a four-year term = 12 laps; a perfect term = 12 perfect laps (168 control passes) with all tokens held.
+
+| Control | Ideal | Board test at end of lap |
+|---|---|---|
+| 000 Scripture | Caesar gets only Caesar's | Every rule cites its source; only enumerated items took blocks without opt-in |
+| 00A Authority | A tool with a timer | Nothing outlived its timer |
+| 00B Signal | Reality isn't bent to fit authority | Node reports show real results, no edited numbers |
+| 00C Property | Ownership comes first | Every block had an owner and moved only with title |
+| 00D Exit | No consent without exit | Every player could leave any opt-in at lap end |
+| 00E Debt | Debt has to die | Every debt has an end date; the debt shrank this lap |
+| 00F Stress | Fail safely | A bad-actor card hit; the board bent without breaking |
+| 00G Ledger | Governed only by what you can see | Every block's path is visible |
+| 00H Constitution | Silence isn't permission | No power used outside the enumerated list |
+| 00I Remedy | Remedy is automatic | Every failure triggered its fix |
+| 00J Version | No change without a record | Every rule change logged with a version |
+| 00K Border | Border held | Window held; no citizen inspected above Level 2 |
+| 00L Citizen trigger | Every citizen can pull it | Every citizen trigger opened a case |
+| 00M Interposition | The founders' sequence | No step skipped before action |
+
+### Three-score proposal (Question 22, open)
+
+Two contacts: citizens with government, and citizens with citizens.
+
+| Score | Measures | Earned by |
+|---|---|---|
+| Drift | The system (reality) | Real data only; win = 100% clean |
+| Contact | Citizens with government | Growth up the CE ladder per budget, closed loops only |
+| Association | Citizens with citizens | Growth in covenants: new parties, new teams, federations |
+
+CE5 is where Contact and Association meet (citizens and officials writing a bill together). Options: (A) three separate scores; (B) two scores, Action with two tracks; (C) three scores plus a CE5 badge.
+
+### Open game questions
+
+- Question 14: where the weekly check-in gets its numbers (app questions, user's own AI, or both).
+- Question 21: streak rule for growth laps.
+- Question 22: three scores or two.
