@@ -413,3 +413,4 @@ Conflicts to resolve [?]:
 - [S] Pair scoring (Question 25): when a second person reaches a CE rung someone already holds, both score as a pair.
 - [S] Scoreboards (Question 22): two. Drift (reality) and Action (covenant), with Action shown by domain: family, church, state. The earlier Contact / Association split is absorbed into the domains.
 - [S] CE names (Question 26): CE0 Unaware, CE1 Sighting, CE2 Evidence, CE3 Contact, CE4 Counsel, CE5 Covenant, in every domain. Follow-up: update Episode 001 script (runtime-republic-videos, episodes/001-follow-the-dollar-home) to match.
+- [S] Weekly check-in numbers (Question 14): both. Quick in-app questions by default (data stays on the phone), plus an "ask my AI" button that sends a ready-made prompt to the player's own Claude or ChatGPT, only when the player chooses.
