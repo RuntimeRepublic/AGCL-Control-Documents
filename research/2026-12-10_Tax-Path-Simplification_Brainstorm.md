@@ -314,3 +314,9 @@ Draft order (KJV, public domain). Each rule rests on the one below it.
 10. Debts end. Release every seventh year (Deuteronomy 15:1–2); jubilee (Leviticus 25).
 
 Ties to the AGCL: rule 3 and 7 match the Master Framework budget order (family first, lower level first); rule 4 matches Point 03 and Drift; rule 5 matches R72; rule 9 matches enumerated-only spending; rule 10 matches 00E.
+
+## 13. Purpose (founder's statements, closing the brainstorm)
+
+- [S] The purpose is not to create a church, but an economic system beyond the love of money: the economics of love of family and neighbor, in guarded liberty.
+- [S] Politics is the art of association. Liberty is the art of elite capture avoidance. The first elite you avoid is love of self.
+- Ties: 000 Rule S8 RP3 (no elite capture); Appendix A proposed in AMD-004 (PR #11).
