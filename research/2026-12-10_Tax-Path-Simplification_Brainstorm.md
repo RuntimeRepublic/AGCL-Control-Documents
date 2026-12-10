@@ -323,3 +323,4 @@ Ties to the AGCL: rule 3 and 7 match the Master Framework budget order (family f
 - [S] Intro video frame chosen: "Election day is one space on the board."
 - [S] Intro video opening hook: "You paid a tax today. Name one thing that dollar bought." Keep "Election day isn't the finish line. It's one space on the board." for later in the video.
 - [S] Placement: the board line comes right after the hook, setting the frame before the 10 points.
+- [S] The 10 points are walked as spaces on the board, each point landing on the space it governs.
