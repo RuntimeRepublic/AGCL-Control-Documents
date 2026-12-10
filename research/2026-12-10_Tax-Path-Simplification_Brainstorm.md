@@ -322,3 +322,4 @@ Ties to the AGCL: rule 3 and 7 match the Master Framework budget order (family f
 - Ties: 000 Rule S8 RP3 (no elite capture); Appendix A proposed in AMD-004 (PR #11).
 - [S] Intro video frame chosen: "Election day is one space on the board."
 - [S] Intro video opening hook: "You paid a tax today. Name one thing that dollar bought." Keep "Election day isn't the finish line. It's one space on the board." for later in the video.
+- [S] Placement: the board line comes right after the hook, setting the frame before the 10 points.
