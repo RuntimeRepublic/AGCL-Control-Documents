@@ -295,3 +295,22 @@ Guardrails:
 - Exit (00D): every covenant is voluntary.
 - Care, not surveillance: looking out for neighbors never means tracking them.
 - Drift stays measured by reality. Money is measured first; other dimensions get a Drift measure only when a real, checkable record exists.
+
+## 12. Biblical economics from the ground up (brainstorm)
+
+[S] Stopping the drift is the first sign of repentance. First rule: a person who does not work should not eat. Work if you can to feed yourself; work to provide for yourself and your family; save money to help others. Tithing is a matter of general equity, defined by the direct imperatives in the Bible such as "feed yourself." Giving follows once a person can feed himself and is in a position to help others.
+
+Draft order (KJV, public domain). Each rule rests on the one below it.
+
+1. Work if you can. "If any would not work, neither should he eat" (2 Thessalonians 3:10). Gleaning (Leviticus 19:9–10): even provision for the poor involved their own work.
+2. Feed yourself; don't be a burden. "Work with your own hands... that ye may have lack of nothing" (1 Thessalonians 4:11–12).
+3. Provide for your family. "If any provide not for his own... he hath denied the faith, and is worse than an infidel" (1 Timothy 5:8).
+4. Deal honestly and owe no one. Just weights and measures (Leviticus 19:35–36; Proverbs 11:1). "Owe no man any thing, but to love one another" (Romans 13:8). "The borrower is servant to the lender" (Proverbs 22:7).
+5. Save. The ant (Proverbs 6:6–8); Joseph's seven years (Genesis 41).
+6. Give from what you have, to those in need. "Rather let him labour... that he may have to give to him that needeth" (Ephesians 4:28). Giving is "according to that a man hath, and not according to that he hath not" (2 Corinthians 8:12).
+7. Care in order: family first, then church. "Let not the church be charged" when family can provide (1 Timothy 5:16). Widows and orphans (James 1:27).
+8. Honor God with firstfruits (Proverbs 3:9). Tithe as general equity (S). Note: Christians disagree on whether a fixed tenth binds under the New Covenant; "general equity" is the Westminster Confession's term for applying Old Testament judicial law (WCF 19.4).
+9. Render to Caesar only what is Caesar's (Matthew 22:21). Warning: a king who takes "the tenth of your seed" and "the tenth of your sheep" makes the people his servants (1 Samuel 8:15–17).
+10. Debts end. Release every seventh year (Deuteronomy 15:1–2); jubilee (Leviticus 25).
+
+Ties to the AGCL: rule 3 and 7 match the Master Framework budget order (family first, lower level first); rule 4 matches Point 03 and Drift; rule 5 matches R72; rule 9 matches enumerated-only spending; rule 10 matches 00E.
