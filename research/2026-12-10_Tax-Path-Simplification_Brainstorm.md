@@ -369,3 +369,4 @@ Tax decay math [C], if .025 means 2.5% of the rate per quarter: after 1 year 90.
 Clock conflict [?]: decay runs every 3 months; laps, node reviews and rate resets run every 4 months.
 
 Runtime = the clocks that run without anyone acting: weekly check-in and 7-day loop lapse; quarterly tax decay; four-month node review and rate reset; yearly default cut; 50-year debt limit. Ties: 00A (authority with a timer), 00E (debt dies), 00I (remedy automatic), Appendix A4 and A10.
+- [S] Decay step changed to 0.25 percentage points per quarter (1 point a year). [C] 10% tax reaches zero in 40 quarters = 10 years without a vote; a 23% tax loses 1 point a year (about 4% of revenue). Earlier 0.025 setting judged too small to pressure Congress.
