@@ -409,3 +409,4 @@ Conflicts to resolve [?]:
 |---|---|---|---|---|
 | 3× | $47,880 | $2.87M | $1.66M | $1.33M |
 | 10× | $159,600 | $9.58M | $5.55M | $4.42M |
+- [S] Unlock line: 3× the poverty guideline, paid from age 60 to 120. Only the amount above the line may be withdrawn or converted to gold; principal at or below the line stays permanent (Point 05.1).
