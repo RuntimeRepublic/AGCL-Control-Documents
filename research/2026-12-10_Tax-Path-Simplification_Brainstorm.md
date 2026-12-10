@@ -393,3 +393,4 @@ Conflicts to resolve [?]:
 - [C] Scale rule: fund needed = yearly spending ÷ yield. Example: $1 trillion a year at a 4% yield needs a $25 trillion fund. Precedents to cite as witnesses: Alaska Permanent Fund; Norway's sovereign fund and its spending rule.
 - Supersedes D6 (domestic borrowing allowed). D4 (opt-out blocks become loans to Treasury) needs rework: open whether existing debt is refinanced into R72 once or paid down directly.
 - [S] Existing debt: opt-out blocks pay it down directly, and R72 holders may buy out foreign-held bonds as they mature. No new debt is issued either way.
+- [S] R72 buyout of foreign bonds: (1) R72 holders buy existing foreign-held bonds on the open market before maturity (no new debt); (2) only when the sinking fund can't cover a bond coming due, Treasury may roll it into an R72 bond, never for more than the old principal. Total debt can only fall.
