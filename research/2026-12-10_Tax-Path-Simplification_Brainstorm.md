@@ -320,3 +320,4 @@ Ties to the AGCL: rule 3 and 7 match the Master Framework budget order (family f
 - [S] The purpose is not to create a church, but an economic system beyond the love of money: the economics of love of family and neighbor, in guarded liberty.
 - [S] Politics is the art of association. Liberty is the art of elite capture avoidance. The first elite you avoid is love of self.
 - Ties: 000 Rule S8 RP3 (no elite capture); Appendix A proposed in AMD-004 (PR #11).
+- [S] Intro video frame chosen: "Election day is one space on the board."
