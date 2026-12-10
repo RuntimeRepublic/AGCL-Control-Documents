@@ -231,6 +231,7 @@ Rules:
 - A covenant needs two or more people agreeing together with God, witnessed (call signs only).
 - The communication path must stay complete both ways. A loop left open 7 days lapses at the Saturday close; it can be renewed.
 - Only continual growth earns points. Holding steady earns nothing. A broken covenant just earns nothing.
+- [S] Growth counts when two people reach the same CE level. Climbing alone earns nothing until someone else stands on that rung with you; growth is measured in people brought up, not in one player's height.
 
 Draft point values (not decided):
 
