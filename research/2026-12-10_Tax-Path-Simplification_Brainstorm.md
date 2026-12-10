@@ -374,3 +374,17 @@ Runtime = the clocks that run without anyone acting: weekly check-in and 7-day l
 - [S] New issue: tariffs must automatically be enumerated spending only.
 - Conflicts to resolve [?]: (a) "no new debt" vs. D6 (domestic borrowing allowed) and AMD-004 A11 (Treasury borrows from R72 accounts); (b) Point 02 currently puts tariff revenue in the state/local sharing pool; (c) Point 06's 50% tariff on offshore labor would also flow to the sinking fund.
 - Scale [V]: net customs duties were about $173 billion in FY2026, down 11% from $195 billion in FY2025, after about $145 billion in refunds; debt-service outlays were a record $1.36 trillion; deficit nearly $2 trillion. Tariff revenue is volatile: in May–September 2026 refunds exceeded collections. A sinking fund that must exceed the budget cannot rest on tariffs alone at today's scale.
+
+### Sinking fund rules [S]
+
+- No new debt is allowed.
+- The Treasury blockchain ledger holds tariff and FairTax receipts as the sinking fund.
+- Other excise taxes are purpose taxes, already directed (e.g., motor fuel to roads), but they must also go through NBBF.
+- The sinking fund must always exceed the budget.
+- New issue: tariff revenue is automatically enumerated spending only.
+
+Conflicts to resolve [?]:
+- "No new debt" vs. D6 (domestic borrowing allowed), D4 (opt-out blocks become loans to Treasury in R72), Point 05.1 (Treasury borrows from citizen funds first) and Point 09 (Treasury borrows only from citizens). Open: does R72 refinancing of existing debt count as new debt?
+- "Tariffs = enumerated only" vs. Point 02, which puts tariff revenue in the pool shared with states.
+- "Fund must exceed budget" means each budget is funded before it is spent. Transition: the first year needs a starting balance.
+- Emergencies (00F): with no new debt, a war or disaster draws on the sinking fund surplus.
