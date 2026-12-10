@@ -211,3 +211,43 @@ CE5 is where Contact and Association meet (citizens and officials writing a bill
 - Question 14: where the weekly check-in gets its numbers (app questions, user's own AI, or both).
 - Question 21: streak rule for growth laps.
 - Question 22: three scores or two.
+
+## 9. Point system, played for keeps (consolidated draft)
+
+**For keeps:** real money, real officials, real covenants. No reset button. Every score and every covenant is on a versioned record (00J). The tokens are real: life, liberty, property.
+
+### Scoreboard 1: Drift (measured by reality)
+
+- Weekly, from real data only (receipts, bank export, public records). No self-reported credit (00B).
+- A tax dollar is clean only if it passes all 14 controls when taken and when spent. A dollar whose path can't be seen is drift (00G).
+- Clean rate = clean ÷ taxes paid. Drift rate = 100% − clean rate. Drift load = drift ÷ weekly household budget.
+- Win = 100% clean. Players can't earn Drift; only changing the system moves it.
+
+### Scoreboard 2: Action (measured by covenant)
+
+[S] Covenant loop: Contact (one way) → Negotiate (two ways) → Covenant (loop closed, written). Same principle in three domains: family (family covenant, written budget), church (church covenant, signed by members), state (civil covenant, charter or law). Label not yet chosen (Covenant Loop / Three Cs / Closed Loop).
+
+Rules:
+- A covenant needs two or more people agreeing together with God, witnessed (call signs only).
+- The communication path must stay complete both ways. A loop left open 7 days lapses at the Saturday close; it can be renewed.
+- Only continual growth earns points. Holding steady earns nothing. A broken covenant just earns nothing.
+
+Draft point values (not decided):
+
+| Growth event | Points |
+|---|---|
+| Open a new contact (one way) | 1 |
+| Reach two-way negotiation | 2 |
+| Close a covenant (written) | 3 |
+| A new party joins a covenant | 1 |
+| Two teams federate by covenant | 3 |
+| Climb a CE rung on a budget | 1 |
+
+### How it adds up
+
+- Weekly: Drift from the check-in; Action from loops grown and closed by Saturday.
+- Lap (four months): perfect lap = 14 of 14 controls pass and all three tokens held.
+- Term (12 laps): perfect term = 12 perfect laps.
+- Election day scores nothing.
+
+Open: streak rule (Question 21); two or three scoreboards (Question 22); point values; loop label (Question 24).
