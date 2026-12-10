@@ -401,3 +401,11 @@ Conflicts to resolve [?]:
 - [S] Default cut (D2): 10% a year when Congress misses its budget deadline. [C] Budget left after missed years: 1 = 90%, 2 = 81%, 3 = 72.9%, 5 = 59.0%.
 - [S] Default-cut floor: the cost of Social Security, interest, defense and the courts, set by a published formula (RP3). Everything above the floor takes the 10% cut.
 - [S] Currency (D7): parked. One dollar for now; border inspection levels (D8) kept for money crossing the border. Two-currency design (USDD / USDI) stays in this log to revisit if foreign dollar flows cause trouble. Reason: with no new borrowing, the main purpose of a second currency is gone.
+- [S] R72 principal vs. gold conversion: depends on account size compared with the poverty level. Example: a person at 60 whose account could pay 10 times the poverty level until age 120 should be allowed to draw or convert; 3 times may be reasonable.
+- [V] 2026 HHS poverty guideline, one person, 48 states: $15,960 (Federal Register, Jan. 15, 2026, 91 FR 1797).
+- [C] Account needed to pay a multiple of poverty from 60 to 120 (60 years), level payments, today's dollars:
+
+| Multiple | Yearly payment | No growth | 2% yield | 3% yield |
+|---|---|---|---|---|
+| 3× | $47,880 | $2.87M | $1.66M | $1.33M |
+| 10× | $159,600 | $9.58M | $5.55M | $4.42M |
