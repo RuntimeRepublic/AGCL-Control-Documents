@@ -1,0 +1,103 @@
+# Brainstorm: Simplifying the Tax Path and Putting Congress in Austerity Mode
+
+Status: BRAINSTORM, DRAFT. Not accepted. James Hodges is the sole acceptance authority.
+Date: 2026-12-10 (America/Chicago)
+Origin: Claude (Opus 5.5), chat session with James Hodges (AGCL Points Introduction brainstorm thread)
+Relates to: Point 01 (H.R. 25), Point 02 (Revenue Sharing), Point 03 (Constitutional Money), Point 05.1 (Power of 72), Point 05.2 (Clawback), Point 05.3 (Enumerated Credit Act), Point 07 (No CBDC), Point 09 (National Debt), Controls 00A, 00B, 00C, 00D, 00E, 00F, 00G, 00H, 00K, 00L
+Evidence labels: [V] documented, [C] calculated, [E] estimate, [S] stated, [?] unknown, UNVERIFIED
+
+All ideas here are AGCL proposals, not current law.
+
+---
+
+## 0. Why this brainstorm exists
+
+Drawing the path a tax dollar follows through the current plan text showed four gaps:
+
+1. **Order of the cuts.** Point 02 takes a fixed state share and Point 05.1 credits 5–25% to R72. Neither says which comes first or what the percentage is taken from. [?]
+2. **Opted-out dollars go three places.** Point 05.2 sends them to debt retirement or goods-only charity. Point 07 sends 75% to debt and 25% to the Sinking Liberty Fund. Episode 004 scripts send all of it to R72. [V, conflict]
+3. **No rule for a failed node.** Episode 004 says the dollar "comes home." No plan file says so. [V, gap]
+4. **Two R72 inflows.** Point 05.1 (auto-credit) and Point 09 (unspent revenue). [V]
+
+Episode 004 scripts also still say "chance." House style is now "opportunity." [V]
+
+---
+
+## 1. Design theme: when Congress does nothing, power shrinks
+
+Every default in this draft favors the taxpayer. Missing a deadline cuts the budget. Failing to confirm a raised inspection level drops it. Silence never grows government (00H: "Silence does not imply permission").
+
+Candidate frame for the 10-point introduction video.
+
+---
+
+## 2. Decisions so far
+
+| # | Decision | Status |
+|---|---|---|
+| D1 | One rule: tax dollars fund enumerated powers only. Paying the debt is enumerated (U.S. Const. Art. I §8 cl. 1). | [S] chosen |
+| D2 | Default cut: if Congress misses the enumerated budget deadline (fiscal year starts Oct. 1, 31 U.S.C. §1102), the budget becomes last year's minus a set %. No shutdown. | [S] chosen; % and floor open |
+| D3 | Opt-in only: tax dollars move in blocks drawn at random (fair draw). A block may not move to a Non-Enumerated Spending item unless its owner opted in to that item. | [S] chosen |
+| D4 | Opt-out blocks retire debt held outside R72 accounts. Each becomes a loan in the owner's R72 account, earning half the market rate, principal repaid in 50 years or less (00E). | [S] chosen |
+| D5 | Rate = half of a published market average, reset every four months (same clock as node reviews). Benchmark: 10-year Treasury yield (Federal Reserve H.15), averaged over the prior four months. Fallback: Moody's Aaa corporate average if the Treasury market becomes too thin. | [S] chosen; fallback may be moot under D6 |
+| D6 | Foreign borrowing banned. Domestic borrowing allowed (citizens and American-owned entities, look-through ownership test as in Point 05.1). Existing foreign-held debt paid in full at maturity, never defaulted (14th Amendment §4). | [S] chosen; borrowing order open |
+| D7 | Privacy inside, inspection at the border. Domestic transactions are never inspected. Money is inspected only at the conversion window between a domestic and an international dollar (USDD / USDI). | [S] leaning; one vs. two currencies open |
+| D8 | Inspection levels at the window rise with measured stress from outside bad actors. A formula raises the level; it drops back unless Congress confirms by roll-call within 30 days. Any raised level expires after four months unless re-proven (00A). | [S] provisional |
+
+---
+
+## 3. Inspection levels (draft for D8)
+
+| Level | When | What is inspected |
+|---|---|---|
+| 1 Normal | Default | Amount only below a threshold; identity above it |
+| 2 Elevated | Published trigger hit | Identity and amount on every conversion |
+| 3 Severe | Published trigger hit | Identity, amount and purpose; volume limits on USDI to USDD |
+| 4 Named actor | Proven case on the public ledger | One country or entity blocked; everyone else stays at their level |
+
+Triggers (measured and published): conversion volume a set % above its four-month average; a USDI discount in outside markets; proven evasion cases on the public ledger; a congressional declaration of war (Art. I §8 cl. 11).
+
+Citizen floor: domestic transactions never inspected; citizens' own crossings never above Level 2; zero cost to citizens (00K Rule K5); records deleted on a fixed schedule; any citizen may challenge a level (00L).
+
+Models: FinCEN Geographic Targeting Orders expire after 180 days unless renewed (31 U.S.C. §5326) [V]. The 2002–2011 color-coded terror alert system was replaced because its levels were vague and seldom lowered [V]; measured triggers avoid that.
+
+---
+
+## 4. Supporting facts
+
+- Total federal debt $40.2 trillion; debt held by the public $32.4 trillion (Sept. 30, 2026). GAO-27-108795. [V]
+- Domestic holdings of federal debt $22 trillion at end of Dec. 2025 (Peter G. Peterson Foundation). [V]
+- Average interest rate on marketable debt 3.443% (July 2026, Joint Economic Committee). [V]
+- Halving that rate on $32.4 trillion saves roughly $550 billion a year, if all of it converts and rates hold. [C, rough]
+- Border search exception: United States v. Ramsey, 431 U.S. 606 (1977). [V]
+- Currency over $10,000 crossing the border must be reported: 31 U.S.C. §5316. [V]
+- Congress may "coin Money, regulate the Value thereof, and of foreign Coin": Art. I §8 cl. 5. [V]
+
+---
+
+## 5. Open items
+
+1. Size and floor of the default cut (D2).
+2. Borrowing order: R72 first at half rate, then the domestic market; or other (D6).
+3. One currency with holder rules, or two currencies (USDD / USDI) at 1:1 with one window (D7).
+4. Gold conversion of R72 accounts vs. Point 05.1's permanent principal rule; physical gold coverage (00F).
+5. Whether the Federal Reserve may hold Treasuries at all (Point 03).
+6. Transition schedule for non-enumerated programs that lose automatic tax funding (expected top objection).
+7. Update Points 05.2, 07 and 09, and the Episode 004 scripts, once D3 to D6 are accepted.
+
+---
+
+## 6. Red team / blue team
+
+- Red: "Debt crisis over" overstates it. The debt changes owners and gets a deadline; principal is still owed. Blue: foreign and Fed creditors are paid off, interest is halved, and every debt has an end date. Video line: "The debt doesn't vanish. It comes home, with a deadline."
+- Red: banning foreign buyers raises borrowing costs during transition and invites retaliation. Blue: domestic demand is already $22 trillion; foreign holders are paid in full, not defaulted.
+- Red: half the market rate shortchanges the taxpayer. Blue: it replaces money the taxpayer would otherwise lose to Congress entirely, and it is first in line for repayment.
+- Red: two currencies breed black markets (Cuba CUC/CUP, merged 2021) and need capital controls. Blue: a fixed 1:1 rate removes most arbitrage, and inspection stays at the border only.
+- Red: an adversary could flood the window to force Level 3. Blue: Level 4 targets named actors; raised levels expire unless Congress confirms.
+
+---
+
+## 7. Control check (whole draft)
+
+- Enumerates and limits government power: yes. Spending limited to enumerated powers; defaults shrink authority; borrowing time-bound and domestic.
+- Protects life, liberty and property: yes, if the citizen floor in Section 3 holds. Taxpayer keeps title to opt-out dollars; domestic privacy preserved; existing creditors paid in full.
