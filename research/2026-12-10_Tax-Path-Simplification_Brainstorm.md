@@ -399,3 +399,4 @@ Conflicts to resolve [?]:
 - [S] No new borrowing, period. No exceptions: the invasion exception and the rollover fallback are both dropped. A maturing bond is paid from the sinking fund, tariffs or trims; R72 holders may still buy existing foreign-held bonds on the open market.
 - [S] Payment priority: (1) Social Security: borrowed by Congress, converted to Treasury bills, and paid back (agrees with Points 04 and 09, Priority-One federal debt); (2) interest on the debt; (3) enumerated powers. Flag: a shortfall would hit enumerated duties such as defense first, so trims must keep that gap from opening.
 - [S] Default cut (D2): 10% a year when Congress misses its budget deadline. [C] Budget left after missed years: 1 = 90%, 2 = 81%, 3 = 72.9%, 5 = 59.0%.
+- [S] Default-cut floor: the cost of Social Security, interest, defense and the courts, set by a published formula (RP3). Everything above the floor takes the 10% cut.
