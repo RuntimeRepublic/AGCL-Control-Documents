@@ -161,7 +161,9 @@ Intro video hook candidate: "Election day isn't the finish line. It's one space 
 
 - **Drift points: measured by reality.** Real data only, no self-reported credit (00B). Clean rate, drift rate and drift load. A dollar whose path can't be seen counts as drift (00G) [S, Question 17 answer A].
 - **Action points: measured by association and covenant.**
-  - Covenant: a player declares a commitment before the lap starts (e.g., reach CE4 on the county budget) and earns points only when it is kept.
-  - Association: work counts when it is done with the team and witnessed by teammates. Candidate rule: two witnesses (Deuteronomy 19:15), by call sign, never real name.
+  - [S] Covenant = witness and agreement: two or more people agreeing together with God (Matthew 18:19–20; Deuteronomy 19:15). A solo pledge is not a covenant.
+  - [S] "Politics is the art of association." Matches Johannes Althusius, *Politica* (1603), who defined politics as the art of associating people to establish, cultivate and conserve social life. Not yet in AGCL_Doctrinal_Foundations; candidate addition beside the Huguenot covenant treatise already cited there.
+  - Federal = from Latin *foedus*, covenant. A team is a covenant; chapters joining together is federation.
+  - Points are earned only by covenants kept together, witnessed by call sign, never real name.
 - **Player ladder for Action:** Civic Encounters scale per budget, CE0 Unaware, CE1 Sighting, CE2 Physical Evidence, CE3 Contact, CE4 Communication, CE5 First Contact Initiated (from Episode 001, CE0 added).
 - Climbing the ladder never makes a dollar clean; only a change in the system does. Drift and Action are kept separate so effort can't hide reality.
