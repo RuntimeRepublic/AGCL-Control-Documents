@@ -411,3 +411,4 @@ Conflicts to resolve [?]:
 | 10× | $159,600 | $9.58M | $5.55M | $4.42M |
 - [S] Unlock line: 3× the poverty guideline, paid from age 60 to 120. Only the amount above the line may be withdrawn or converted to gold; principal at or below the line stays permanent (Point 05.1).
 - [S] Pair scoring (Question 25): when a second person reaches a CE rung someone already holds, both score as a pair.
+- [S] Scoreboards (Question 22): two. Drift (reality) and Action (covenant), with Action shown by domain: family, church, state. The earlier Contact / Association split is absorbed into the domains.
