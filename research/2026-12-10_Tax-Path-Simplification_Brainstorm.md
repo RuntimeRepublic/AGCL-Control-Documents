@@ -272,3 +272,26 @@ Guardrails:
 - Family and church numbers stay inside the family or church. The team sees only the CE level, never dollar amounts (same rule as the Episode 001 team packet).
 - Church polity varies (congregational, elder-led, hierarchical). CE5 follows the church's own rules for adopting a budget or covenant.
 - Pair rule applies in every domain: two household members, two church members, or two citizens reaching the same rung.
+
+## 11. Beyond money (brainstorm)
+
+[S] It is not just about money. Money comes first (first things first), but the game does not stop there. It is about security as a community, looking out for other people, having the resources, a knowledge base, and direct accountability.
+
+Scripture note: "the love of money is the root of all evil" (1 Timothy 6:10, KJV). Money is the first thing measured because it is the easiest to measure, not the goal.
+
+Draft: five dimensions beyond money, each run through the same Three Cs and CE ladder in family, church and state.
+
+| Dimension | What it means | Family example | Church example | State example |
+|---|---|---|---|---|
+| Money (first) | Where it comes from and goes | Written budget | Open church books | Clean tax dollars |
+| Security | Safe as a community | Household emergency plan | Members' check-in network in a crisis | Border, courts, public safety doing their enumerated job |
+| Care | Looking out for others (Galatians 6:2; James 1:27) | Caring for aging parents and children | Widows, orphans, the sick | Goods-only charity under Point 05.2 |
+| Resources | Having what's needed | Food, tools, savings | Skills and supplies members volunteer | R72 and reserves |
+| Knowledge | A shared knowledge base | Family records, lessons learned | Teaching, mentoring | RRU courses, public ledger, open bills |
+| Accountability | A named person answers, directly | Each job has an owner | Leaders answer to members | Node manager, four-month review |
+
+Guardrails:
+- Ownership before pooling (00C): shared resources are offered with clear title and can be taken back.
+- Exit (00D): every covenant is voluntary.
+- Care, not surveillance: looking out for neighbors never means tracking them.
+- Drift stays measured by reality. Money is measured first; other dimensions get a Drift measure only when a real, checkable record exists.
