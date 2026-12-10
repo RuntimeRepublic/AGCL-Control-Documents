@@ -352,3 +352,20 @@ Rule of 72: years to double ≈ 72 ÷ rate. At 2%, about 36 years; at 3%, about 
 - Follow one $100 block through the runtime: register, draw, opt out, buys back outside debt, becomes a loan in R72, rate resets each lap, doubles in about 36 years at 2%.
 - A recurring "follow the $100" check-in across episodes.
 - A live runtime clock page on RuntimeRepublic.com (next lap, next budget deadline) that videos point to.
+
+## 14. Sinking funds and the Runtime feature (brainstorm)
+
+[S] Government must run sinking funds. Reasons given: (1) taxation is based on events, not existence; (2) all taxes dissipate .025 every 3 months unless increased by vote; (3) money lost to waste, fraud and abuse must be paid back (stretch goal). The system's Runtime feature may need its own video.
+
+Where they are today: the citizen side exists (Point 05.1, the Alexander Hamilton Power of 72 Sinking Liberty Fund = R72). The government side is missing from the board.
+
+Draft government sinking funds:
+- **Debt Retirement Fund:** set aside each quarter to repay R72 loans and domestic debt on schedule (≤50 years, 00E). Hamilton's 1790 sinking fund is the precedent (date to verify before recording).
+- **Decay Reserve:** event-based revenue rises and falls with spending, and rates shrink by default, so every enumerated duty funds its future costs in advance instead of borrowing.
+- **Restitution Fund (stretch):** money lost to waste, fraud or abuse is repaid to taxpayers' R72 accounts from the failing agency's own budget, never from new taxes. Scripture: principal plus a fifth (Numbers 5:7); fourfold (Exodus 22:1; Luke 19:8).
+
+Tax decay math [C], if .025 means 2.5% of the rate per quarter: after 1 year 90.4% of the starting rate remains; after 4 years 66.7%; after 10 years 36.3%. If .025 means 0.025 percentage points per quarter, a 23% rate falls to 22.6% after 4 years. Meaning not yet decided [?].
+
+Clock conflict [?]: decay runs every 3 months; laps, node reviews and rate resets run every 4 months.
+
+Runtime = the clocks that run without anyone acting: weekly check-in and 7-day loop lapse; quarterly tax decay; four-month node review and rate reset; yearly default cut; 50-year debt limit. Ties: 00A (authority with a timer), 00E (debt dies), 00I (remedy automatic), Appendix A4 and A10.
