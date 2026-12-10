@@ -324,3 +324,31 @@ Ties to the AGCL: rule 3 and 7 match the Master Framework budget order (family f
 - [S] Intro video opening hook: "You paid a tax today. Name one thing that dollar bought." Keep "Election day isn't the finish line. It's one space on the board." for later in the video.
 - [S] Placement: the board line comes right after the hook, setting the frame before the 10 points.
 - [S] The 10 points are walked as spaces on the board, each point landing on the space it governs.
+
+## 14. Sinking funds and the Runtime feature (brainstorm)
+
+[S] Where are the sinking funds? The system's Runtime feature needs explaining, and may need to be followed on video.
+
+- **Where:** Point 05.1's individually owned Sinking Liberty Fund is the account the videos call R72 ("Power of 72"). On the board it is the "Your R72" space. Candidate relabel: "Your Sinking Fund (R72)". The plan files never use the term "R72"; the naming should be made consistent.
+- **Point 05.1 already has runtime rules:** contribution rate rises 1 point a month toward 25% unless a recorded reduction vote occurs; surplus reverts to citizens' funds; federal spending must decline annually until debt reaches zero; budget failure triggers cuts to non-enumerated spending first; no foreign or Federal Reserve borrowing.
+- Hamilton's sinking fund (1790) is the precedent in the name. UNVERIFIED: exact act and date before recording.
+
+### The Runtime: the clocks that run without Congress
+
+| Clock | What runs automatically |
+|---|---|
+| Every purchase | Tax collected at the register and recorded as blocks |
+| Weekly | Check-in; Drift score; open loops lapse after 7 days |
+| Monthly | R72 contribution rate rises 1 point unless Congress votes a reduction; holder may draw up to 33% of monthly yield |
+| Every 4 months (one lap) | Rate reset to half the market average; node reviews; raised inspection levels expire unless re-proven |
+| Yearly (Oct. 1) | Budget deadline; missed deadline = automatic cut; spending must decline until debt is zero |
+| Up to 50 years | Every loan from R72 repaid in full |
+
+Principle: the clock runs the rules; Congress can only vote to slow or reduce. "When Congress does nothing, power shrinks" is the runtime.
+
+Rule of 72: years to double ≈ 72 ÷ rate. At 2%, about 36 years; at 3%, about 24 years. Illustration only. [C]
+
+### Video ideas
+- Follow one $100 block through the runtime: register, draw, opt out, buys back outside debt, becomes a loan in R72, rate resets each lap, doubles in about 36 years at 2%.
+- A recurring "follow the $100" check-in across episodes.
+- A live runtime clock page on RuntimeRepublic.com (next lap, next budget deadline) that videos point to.
