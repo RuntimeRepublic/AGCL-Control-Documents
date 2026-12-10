@@ -388,3 +388,7 @@ Conflicts to resolve [?]:
 - "Tariffs = enumerated only" vs. Point 02, which puts tariff revenue in the pool shared with states.
 - "Fund must exceed budget" means each budget is funded before it is spent. Transition: the first year needs a starting balance.
 - Emergencies (00F): with no new debt, a war or disaster draws on the sinking fund surplus.
+- [S] Debt stops. There is no reason to borrow in a property-rights-secured economy. Possible single exception: invasion by a foreign army (U.S. Const. Art. I §8 cl. 15; Art. IV §4).
+- [S] The nation's goal is to replace taxes with interest on savings. Existing tie: Point 05.1 already sends 25% of R72 bank-lending returns to federal, state and local governments.
+- [C] Scale rule: fund needed = yearly spending ÷ yield. Example: $1 trillion a year at a 4% yield needs a $25 trillion fund. Precedents to cite as witnesses: Alaska Permanent Fund; Norway's sovereign fund and its spending rule.
+- Supersedes D6 (domestic borrowing allowed). D4 (opt-out blocks become loans to Treasury) needs rework: open whether existing debt is refinanced into R72 once or paid down directly.
