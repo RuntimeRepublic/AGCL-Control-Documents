@@ -2,6 +2,11 @@
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL control documents, policy nodes, mechanisms, and future revisions
+Version: 0.2 (proposed in AMD-005; the unversioned text remains in force until adopted)
+Date: 2026-12-11
+Adopted: pending (merge of AMD-005 by the founder)
+Effective: 7 days after adoption (Rule J6)
+Supersedes: unversioned text (before 2026-12-11)
 
 
 I. PURPOSE
@@ -111,6 +116,30 @@ Amendments must disclose downstream effects on:
 Silence constitutes noncompliance.
 
 
+Rule J12 — Tax Form Lock  
+The form of every AGCL-governed tax must be written into the constitution of the government that levies it.
+
+The form includes:
+- What the tax falls on (its base)
+- What it may never fall on
+- How it is collected and shown to the payer
+- The ban on a second tax on the same base
+
+The form may not be changed by:
+- Statute
+- Budget act
+- Administrative rule
+- Emergency declaration
+
+Changing the form requires a constitutional amendment approved by the voters of that government.
+
+The rate, and each government's share of it, expire and are renewed under Authority and Expiration Control (00A).
+The form is a limit, not a grant of authority. Without a renewed rate, the tax collects nothing.
+
+A tax whose form is set only by statute fails this Control.
+Conversion is not amendment.
+
+
 VIII. EMERGENCY AMENDMENTS
 
 Rule J9 — Emergency Limitation  
@@ -158,3 +187,27 @@ XII. DECLARATION
 A free system remembers its changes.
 
 This Control ensures AGCL evolves by consent, not drift.
+
+
+XIII. AMENDMENT RECORD
+
+Amendment 0.2 — Rule J12, Tax Form Lock (AMD-005)
+Proposed: 2026-12-11, by pull request, for the founder's review.
+Published: pending (pull request).
+Adopted: pending.
+Notice interval (Rule J6): 7 days after adoption.
+
+Scope (Rule J4)
+Affected document: 00J — System Amendment and Version Control only.
+Sections altered: Header (version 0.2); VII Compatibility and Cascade Checks (new Rule J12); new XIII Amendment Record. No existing rule text is changed.
+Intended effect: a clean tax cannot be turned into a different tax by ordinary legislation. Its form lives in the constitution; only voters can change it. Rates still expire under 00A.
+Unintended risks: (a) read as making a tax permanent, against 00A. Guard: J12 locks the limits, not the authority; the rate still expires. (b) a bad form, once locked, is hard to remove. Guard: the form can be removed by the same voter process that adopted it, and 00L and 00M still apply.
+
+Cascade impact (Rule J8)
+Authority: narrows it. Legislatures lose the power to change a tax's form by statute.
+Property rights: strengthened. A tax locked off owned property (00C) cannot be turned back onto it by statute.
+Exit mechanics: unchanged (00D).
+Debt obligations: unchanged (00E).
+Downstream documents: Points 01 and 02 and the Kansas Clean-Sweep Tax Model should cite J12 as the reason the tax must be adopted by constitutional amendment.
+
+Prior version (Rule J2): the unversioned text is preserved unchanged in this repository's history.
