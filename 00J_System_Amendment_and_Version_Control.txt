@@ -2,10 +2,10 @@
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL control documents, policy nodes, mechanisms, and future revisions
-Version: 0.2 (proposed in AMD-005; the unversioned text remains in force until adopted)
+Version: 0.2
 Date: 2026-12-11
-Adopted: pending (merge of AMD-005 by the founder)
-Effective: 7 days after adoption (Rule J6)
+Adopted: 2026-12-11, by the founder (pull request #12, merged)
+Effective: 2026-12-18 (Rule J6, 7 days)
 Supersedes: unversioned text (before 2026-12-11)
 
 
@@ -193,9 +193,9 @@ XIII. AMENDMENT RECORD
 
 Amendment 0.2 — Rule J12, Tax Form Lock (AMD-005)
 Proposed: 2026-12-11, by pull request, for the founder's review.
-Published: pending (pull request).
-Adopted: pending.
-Notice interval (Rule J6): 7 days after adoption.
+Published: 2026-12-11 (pull request #12, merged).
+Adopted: 2026-12-11, by the founder.
+Notice interval (Rule J6): 7 days. Takes effect 2026-12-18.
 
 Scope (Rule J4)
 Affected document: 00J — System Amendment and Version Control only.
