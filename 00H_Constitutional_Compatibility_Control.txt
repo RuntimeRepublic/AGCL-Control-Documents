@@ -2,6 +2,10 @@
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL-governed authorities, programs, funds, taxes, debts, enforcement actions, and delegated powers
+Version: 0.1
+Date: 2026-05-03
+Adopted: 2026-05-03 (first published in this repository, commit abe0239; date recorded by AMD-006, founder to confirm)
+Supersedes: none
 
 
 I. PURPOSE
