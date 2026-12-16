@@ -2,7 +2,7 @@
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL control documents, policy nodes, mechanisms, and future revisions
-Version: 0.2
+Version: 0.2 (0.3 proposed by AMD-008, pending adoption)
 Date: 2026-12-11
 Adopted: 2026-12-11, by the founder (pull request #12, merged)
 Effective: 2026-12-18 (Rule J6, 7 days)
@@ -140,6 +140,31 @@ A tax whose form is set only by statute fails this Control.
 Conversion is not amendment.
 
 
+Rule J13 — Open Process
+Every step that makes or changes a rule, a tax, or an AGCL document must happen in public view and be recorded.
+
+The steps include:
+- Drafting and proposal
+- Debate, markup and negotiation
+- Every vote, with each member's vote recorded by name
+- Final text, published before the vote
+- Adoption, amendment and repeal
+- Rules, guidance and procedures written to carry it out
+
+Out of view includes:
+- Closed-door sessions, caucuses or negotiations that change text
+- Unpublished drafts or text added after the vote
+- Unrecorded votes
+- Private communications that shape the outcome and are not disclosed
+
+If any part of the process is done out of view, it fails this Control.
+A rule or tax made by a failed process is void under Rule J10.
+
+This rule governs how rules are made and changed. It does not open the private records of individual citizens.
+
+Sunlight is the process, not a report on it.
+
+
 VIII. EMERGENCY AMENDMENTS
 
 Rule J9 — Emergency Limitation  
@@ -211,3 +236,20 @@ Debt obligations: unchanged (00E).
 Downstream documents: Points 01 and 02 and the Kansas Clean-Sweep Tax Model should cite J12 as the reason the tax must be adopted by constitutional amendment.
 
 Prior version (Rule J2): the unversioned text is preserved unchanged in this repository's history.
+
+Amendment 0.3 — Rule J13, Open Process (AMD-008)
+Proposed: 2026-12-16, by pull request, for the founder's review.
+Status: PROPOSED. Not adopted. Notice interval (Rule J6): 7 days after adoption.
+
+Scope (Rule J4)
+Affected document: 00J — System Amendment and Version Control only.
+Sections altered: Header (0.3 proposed); VII Compatibility and Cascade Checks (new Rule J13); XIII Amendment Record. No existing rule text is changed.
+Intended effect: any rule or tax made or changed out of public view, at any step, fails 00J.
+Unintended risks: (a) read as opening private taxpayer records. Guard: J13 covers the process, not individual citizens' records. (b) read as banning private study or drafting by one person before proposal. Guard: a draft becomes part of the process once it is proposed, and must then be published in full with its history.
+
+Cascade impact (Rule J8)
+Authority: narrows it. Closed-door negotiation can no longer produce valid law.
+Property rights: strengthened. Hidden text cannot move a tax onto property.
+Exit mechanics: unchanged (00D).
+Debt obligations: unchanged (00E).
+Downstream documents: 00G (Public Ledger) and the 14-Point Clean Tax Test script gate 12 should cite J13.
