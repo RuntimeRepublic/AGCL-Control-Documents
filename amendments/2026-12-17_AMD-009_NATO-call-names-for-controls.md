@@ -1,6 +1,6 @@
 # AMD-009 — Call names for the controls (NATO phonetic alphabet)
 
-Status: PROPOSED (pull request, for the founder's review). Not adopted.
+Status: ADOPTED 2026-12-17 by the founder (approved in chat; PR #17 merged). Header lines applied in a follow-up PR.
 Proposed: 2026-12-17, by Claude (Opus 5.5) at James Hodges's direction ("I want NATO Phonetic Alphabet used for AGCL control docs"; scope chosen: spoken use now, plus this amendment).
 Version (Rule J1): header metadata only; no rule text changes. Founder to decide whether each control's version moves (for example 0.1 to 0.1.1) or stays.
 Number note: AMD-007 is reserved for the Control 000 elite-capture draft, not yet proposed.

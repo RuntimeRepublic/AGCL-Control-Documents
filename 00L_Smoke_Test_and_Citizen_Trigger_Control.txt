@@ -1,4 +1,5 @@
 00L — Smoke Test and Citizen Trigger Control
+Call name: Control Lima (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Draft (not adopted)
 Version: 0.1

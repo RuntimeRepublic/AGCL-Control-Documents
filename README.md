@@ -37,3 +37,17 @@ Before joining a team, every member, founders included, maps their own objective
 
 FairTax.org
 BlueprintLiberty.com
+
+## Call names (AMD-009)
+
+Say the controls by call name; the number stays the official ID.
+
+| Control | Call name | Control | Call name |
+| --- | --- | --- | --- |
+| 000 | Control Zero | 00G | Control Golf |
+| 00A | Control Alpha | 00H | Control Hotel |
+| 00B | Control Bravo | 00I | Control India |
+| 00C | Control Charlie | 00J | Control Juliett |
+| 00D | Control Delta | 00K | Control Kilo |
+| 00E | Control Echo | 00L | Control Lima |
+| 00F | Control Foxtrot | 00M | Control Mike |
