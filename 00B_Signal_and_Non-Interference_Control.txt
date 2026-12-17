@@ -1,4 +1,5 @@
 00B — Signal and Non-Interference Control
+Call name: Control Bravo (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Canonical System Control
 Scope: All AGCL and NBBF-governed information, reporting, measurement, audit, and feedback systems

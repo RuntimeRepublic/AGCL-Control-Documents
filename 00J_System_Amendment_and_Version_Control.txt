@@ -1,4 +1,5 @@
 00J — System Amendment and Version Control
+Call name: Control Juliett (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL control documents, policy nodes, mechanisms, and future revisions

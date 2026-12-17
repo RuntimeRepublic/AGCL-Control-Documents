@@ -1,4 +1,5 @@
 00F — Uncertainty and Black-Swan Stress Control
+Call name: Control Foxtrot (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL-governed systems exposed to uncertainty, shock, tail risk, or systemic failure

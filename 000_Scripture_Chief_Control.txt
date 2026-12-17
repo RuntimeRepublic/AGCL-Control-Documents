@@ -1,4 +1,5 @@
 000 — Scripture Chief Control
+Call name: Control Zero (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Adopted
 Version: 0.3
