@@ -231,7 +231,7 @@ The Master Framework says controls override the plan. These need a follow-up ame
 3. **What counts as administration? DECIDED 2026-12-19 (James):** the excise pays for the road job itself, including engineering and inspection for a named project. Overhead, collection, audit and enforcement come from general funds. C16 now says this.
 4. **Fuel would carry both taxes.** Kansas does not charge sales tax on motor fuel today when the fuel excise has been paid (K.S.A. 79-3606(a); K.A.R. 92-19-57). Under C14 and C16, fuel would carry the sales tax and the excise. That keeps one base for everyone (H13), but it must be said openly.
 5. **Transition for H15.** Label, vote, enforce. Put to James on 2026-12-19 for correction; none was given.
-6. **How hard should a local charter be to change? DECIDED 2026-12-19 (James):** 60% of voters at a November general election. H18 says even-numbered years because Kansas holds many local elections in odd-numbered years, when fewer people usually vote.
+6. **How hard should a local charter be to change? DECIDED 2026-12-19 (James):** 60% of voters at a November general election. H18 says even-numbered years because far more Kansans vote then. Local elections have been held in odd-numbered years, when turnout is lower (a 2026 bill, HB 2452, would move them; its final outcome is UNVERIFIED).
 7. **Still draft figures:** the 90 days and the interest in I11.
 
 ## Regulative Principles check (000 Rule S8)
