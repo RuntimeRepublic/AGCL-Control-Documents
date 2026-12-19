@@ -1,6 +1,7 @@
 # AMD-010 — Taxpayer Supremacy Rules (Controls Alpha, Charlie, Echo, Golf, Hotel, India)
 
-Status: PROPOSED (pull request, for the founder's review). Not adopted. No control file is changed by this pull request.
+Status: PROPOSED. Not adopted. No control file has changed.
+Record: the proposal file was merged early, by mistake, on 2026-12-19 (pull request #19). That merge published the proposal. It did not adopt any rule (Rule J3).
 Proposed: 2026-12-19, by Claude (Opus 5.5) at James Hodges's direction. James chose to place the rules in the existing controls (the count stays at 14), chose which rules go in this round, and set the fuel excise terms.
 Version (Rule J1): if adopted, 00A, 00C, 00E, 00G, 00H and 00I each go from 0.1 to 0.2.
 Notice interval (Rule J6): 7 days after adoption.
@@ -21,7 +22,7 @@ The controls limit authority, debt, secrecy and property tax. They do not yet sa
 
 Government also has ways around limits like these: call spending a "tax break," call debt a "commitment," call a tax a "fee," or have a contractor do it. Five of the rules close those doors.
 
-## The 13 rules
+## The 14 rules
 
 | Rule | Name | Control | From |
 | --- | --- | --- | --- |
@@ -29,6 +30,7 @@ Government also has ways around limits like these: call spending a "tax break," 
 | C14 | One Tax, One Bite | Charlie (00C) | [S] |
 | C15 | A Fee Is Not a Tax in Disguise | Charlie (00C) | [C] |
 | C16 | An Excise Serves Its Stated Purpose | Charlie (00C) | [S] |
+| C17 | Tariffs, Limited | Charlie (00C) | [C], chosen by James |
 | E13 | A Promise Is a Debt | Echo (00E) | [C] |
 | E14 | No Guarantee on the Taxpayer's Back | Echo (00E) | [C], from James's KPERS position |
 | G12 | A Tax Break Is Spending | Golf (00G) | [C] |
@@ -63,7 +65,7 @@ Government also has ways around limits like these: call spending a "tax break," 
 > - Each government sets its own share by recorded vote, and that share expires under 00A.
 > - No tax may fall on a tax, on savings already taxed, on income, or on owning property.
 >
-> The only tax that may stand beside it is an excise that meets Rule C16.
+> Only two taxes may stand beside it: an excise that meets Rule C16 and a tariff that meets Rule C17.
 
 > **Rule C15 — A Fee Is Not a Tax in Disguise**
 > A fee pays for a specific service the payer chose to use. It may not exceed the cost of providing that service.
@@ -81,7 +83,22 @@ Government also has ways around limits like these: call spending a "tax break," 
 >
 > A federal, state or local government that cannot pay from general funds to manage an excise may not levy one.
 >
+> For the motor fuel excise, road work means labor, materials, equipment, engineering and inspection charged to a specific, named road or bridge project. Everything else is administrative cost, including department overhead, tax collection, audit and enforcement. A cost that cannot be tied to a named project is administrative.
+>
 > An excise shown to the payer this way is not a hidden or indirect tax under Rule H7.
+
+> **Rule C17 — Tariffs, Limited**
+> A tariff may be levied beside the one tax only if all of these are true:
+>
+> 1. It is federal. No state or local government may levy one.
+> 2. It is charged only on goods and services from outside the country: goods when they enter, services when they are paid for.
+> 3. Congress sets the rate by recorded vote. That power may not be delegated (Rule H3).
+> 4. It expires under 00A unless Congress votes to renew it.
+> 5. The same import pays the same rate, whoever brings it in. No company may be given its own exemption.
+> 6. Its revenue goes to lower the sales tax rate.
+> 7. The public ledger shows each tariff, its rate and what it raised.
+>
+> A tariff that meets these terms is not a hidden or indirect tax under Rule H7.
 
 ### Control Echo (00E), Section V, after Rule E4
 
@@ -159,7 +176,7 @@ Proposed text:
 >
 > - Every government keeps a Taxpayer Repayment Sinking Fund large enough to repay the spending it has at risk of being ruled invalid.
 > - When spending is ruled invalid, taxpayers are repaid in full, with interest, within 90 days. *(90 days and interest are draft figures.)*
-> - Repayment goes to the taxpayers' own Sinking Liberty Fund accounts (Point 05.1).
+> - The repayment is divided equally among all households on the prebate roll of the government that failed, and paid into their own Sinking Liberty Fund accounts (Point 05.1). No purchase records are kept or used to divide it.
 > - The fund is filled from the government's own operating budget, never from a new tax or an excise.
 > - A government whose fund is short may not start new spending.
 > - The fund pays refunds only. Its balance is public, and any excess goes back to taxpayers.
@@ -181,6 +198,8 @@ The Master Framework says controls override the plan. These need a follow-up ame
 | --- | --- | --- |
 | Point 02 | Allows a separate state or local sales tax beside the shared federal tax | One tax with three shares (C14) |
 | Point 02 | Fuel tax is "for transportation infrastructure," with no limit on administration | Roads and bridges only, no administration (C16) |
+| Point 02 | Tariff revenue goes into the shared pool | Tariff revenue lowers the sales tax rate (C17) |
+| Point 06 | Sets a 50% tariff on services in the plan text | Keep it only as a proposal to Congress: recorded vote, expiration, same rate for all (C17) |
 | Point 02 | Legacy fees are locked to a 10-year average | Cost-of-service test (C15) |
 | Point 02 | Clawback money goes to debt or sinking funds | Taxpayers' accounts (I11) |
 | Point 05.2 | Clawback goes to debt or to charity in goods | Taxpayers' accounts (I11) |
@@ -189,9 +208,9 @@ The Master Framework says controls override the plan. These need a follow-up ame
 
 ## Open items for the founder
 
-1. **Who gets the refund?** A sales tax is collected without names, and Points 02 and 07 forbid tracking purchases. So the system cannot know exactly who paid which dollar. I11 needs a formula. One option: an equal share to every household already on the prebate roll.
-2. **Tariffs.** Point 02 counts tariffs in the revenue pool. C14 does not mention them. They need to be named as an exception or folded in.
-3. **What counts as administration?** Suggested line: labor, materials, equipment and engineering for a specific road project are road work. Department overhead, collection, audit and enforcement are administration.
+1. **Who gets the refund? DECIDED 2026-12-19 (James):** an equal share to every household on the prebate roll, paid into their accounts. A sales tax is collected without names, and Points 02 and 07 forbid tracking purchases, so no one can know exactly who paid which dollar. Known trade-off: households that spend more get back less than they paid. The text of I11 now says this.
+2. **Tariffs. DECIDED 2026-12-19 (James):** allowed as the second named exception, with limits (C17). Federal power to levy them is in the U.S. Constitution, Article I, Section 8, Clause 1. Known trade-off: when an importer passes a tariff into the price, the sales tax is charged on that higher price, so part of a tax is taxed. The ledger line in C17 makes the tariff visible, but it does not remove that overlap.
+3. **What counts as administration? DECIDED 2026-12-19 (James):** the excise pays for the road job itself, including engineering and inspection for a named project. Overhead, collection, audit and enforcement come from general funds. C16 now says this.
 4. **Fuel would carry both taxes.** Kansas does not charge sales tax on motor fuel today when the fuel excise has been paid (K.S.A. 79-3606(a); K.A.R. 92-19-57). Under C14 and C16, fuel would carry the sales tax and the excise. That keeps one base for everyone (H13), but it must be said openly.
 5. **Transition for H15.** See the first red-team item.
 
@@ -210,7 +229,7 @@ The Master Framework says controls override the plan. These need a follow-up ame
 - Property rights: strengthened (C14, I11).
 - Exit (00D): strengthened. Tax is paid only when buying.
 - Debt (00E): more commitments count as debt. Existing shortfalls get an end date.
-- Rule J12 (Tax Form Lock): C14 and C16 must be adopted by constitutional amendment. C16 is the one named exception to "a ban on a second tax on the same base."
+- Rule J12 (Tax Form Lock): C14, C16 and C17 must be adopted by constitutional amendment. C16 and C17 are the two named exceptions to "a ban on a second tax on the same base."
 - Downstream: the Sales-Tax County essay (research/2026-12-17) fits C14. The open clarification on enumeration (research/2026-12-16) is settled in part by H15: its questions on scope and source are answered. Its transition and Kansas-path questions stay open.
 
 ## Red team / blue team
@@ -229,7 +248,7 @@ The Master Framework says controls override the plan. These need a follow-up ame
    **Blue:** H16 says no one gets more than one vote. Under a sales tax, nearly everyone who buys anything is a taxpayer.
 7. **Red:** "No guarantee means workers carry the investment risk."
    **Blue:** Yes, for new promises. In return they own the account. Promises already earned are kept.
-8. **Red:** "Thirteen rules in one amendment is too much at once."
+8. **Red:** "Fourteen rules in one amendment is too much at once."
    **Blue:** They depend on each other, and the founder can strike any rule before adoption.
 
 - Status: OPEN for the founder's review.
