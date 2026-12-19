@@ -22,7 +22,7 @@ The controls limit authority, debt, secrecy and property tax. They do not yet sa
 
 Government also has ways around limits like these: call spending a "tax break," call debt a "commitment," call a tax a "fee," or have a contractor do it. Five of the rules close those doors.
 
-## The 14 rules
+## The 15 rules
 
 | Rule | Name | Control | From |
 | --- | --- | --- | --- |
@@ -39,6 +39,7 @@ Government also has ways around limits like these: call spending a "tax break," 
 | H15 | Enumeration at Every Level | Hotel (00H) | [S] |
 | H16 | Taxpayer Supremacy First | Hotel (00H) | [S] |
 | H17 | No Pass-Through | Hotel (00H) | [C] |
+| H18 | The Local Charter Is a Constitution | Hotel (00H) | [S] |
 | I11 | One Clawback, Fully Funded | India (00I) | [S] |
 
 ## Text to add
@@ -131,7 +132,7 @@ Current text: "A power explicitly granted to the federal government by the Unite
 
 Proposed text:
 
-> A power explicitly granted to a government by a constitution that binds it. For the federal government, that is the United States Constitution. For a state and the local governments within it, that is the state constitution, within the limits of the United States Constitution.
+> A power explicitly granted to a government by a constitution that binds it. For the federal government, that is the United States Constitution. For a state, that is its state constitution, within the limits of the United States Constitution. For a local government, that is a charter that meets Rule H18, within the limits of both.
 
 ### Control Hotel (00H), Section VII, after Rule H8
 
@@ -158,6 +159,13 @@ Proposed text:
 > - **NES** (Non-Enumerated Spending)
 >
 > A statute may carry out an enumerated power. It may not create one. An unlabeled line is NES. Powers not granted are reserved to the people.
+>
+> State and local governments phase this in:
+> 1. **Label.** Every spending line is labeled in the next budget. Nothing is cut because of its label.
+> 2. **Vote.** At the next general election, voters decide which powers to add to their state constitution or local charter.
+> 3. **Enforce.** After that election, Rule I11 applies to spending that is still NES. If a governing body does not put the question to the voters, enforcement begins on the same date anyway.
+>
+> *(The phase-in is a draft, pending James's confirmation.)*
 
 > **Rule H16 — Taxpayer Supremacy First**
 > The first question for every tax, budget, debt and contract is whether it serves the taxpayer who pays for it.
@@ -168,6 +176,17 @@ Proposed text:
 
 > **Rule H17 — No Pass-Through**
 > The rules follow the dollar. A grantee, contractor, authority or association that spends tax money is bound by the same limits as the government that gave it.
+
+> **Rule H18 — The Local Charter Is a Constitution**
+> Every city, county, school district, township and special district acts under a written charter, or a constitutional section of its charter, that serves as its constitution.
+>
+> - It lists the powers granted and the purposes tax money may be spent on.
+> - It complies with the state constitution and the United States Constitution. It may not grant a power that either one denies.
+> - The governing body may not change it by its own vote. Electing new members does not change it.
+> - Changing it takes extraordinary effort: approval by at least 60% of those voting, at a November general election. *(60% is a draft figure.)*
+> - A change may be proposed by two-thirds of the governing body or by petition of the voters.
+>
+> A local government without such a charter has no enumerated powers of its own. Its spending follows the phase-in of Rule H15.
 
 ### Control India (00I), Section VI, after Rule I6
 
@@ -212,7 +231,8 @@ The Master Framework says controls override the plan. These need a follow-up ame
 2. **Tariffs. DECIDED 2026-12-19 (James):** allowed as the second named exception, with limits (C17). Federal power to levy them is in the U.S. Constitution, Article I, Section 8, Clause 1. Known trade-off: when an importer passes a tariff into the price, the sales tax is charged on that higher price, so part of a tax is taxed. The ledger line in C17 makes the tariff visible, but it does not remove that overlap.
 3. **What counts as administration? DECIDED 2026-12-19 (James):** the excise pays for the road job itself, including engineering and inspection for a named project. Overhead, collection, audit and enforcement come from general funds. C16 now says this.
 4. **Fuel would carry both taxes.** Kansas does not charge sales tax on motor fuel today when the fuel excise has been paid (K.S.A. 79-3606(a); K.A.R. 92-19-57). Under C14 and C16, fuel would carry the sales tax and the excise. That keeps one base for everyone (H13), but it must be said openly.
-5. **Transition for H15.** See the first red-team item.
+5. **Transition for H15.** Drafted as label, vote, enforce. Pending James's confirmation.
+6. **How hard should a local charter be to change?** James (2026-12-19): it must take extraordinary effort and may not change just because new board members are elected. The 60% figure in H18 is a draft.
 
 ## Regulative Principles check (000 Rule S8)
 
@@ -230,7 +250,8 @@ The Master Framework says controls override the plan. These need a follow-up ame
 - Exit (00D): strengthened. Tax is paid only when buying.
 - Debt (00E): more commitments count as debt. Existing shortfalls get an end date.
 - Rule J12 (Tax Form Lock): C14, C16 and C17 must be adopted by constitutional amendment. C16 and C17 are the two named exceptions to "a ban on a second tax on the same base."
-- Downstream: the Sales-Tax County essay (research/2026-12-17) fits C14. The open clarification on enumeration (research/2026-12-16) is settled in part by H15: its questions on scope and source are answered. Its transition and Kansas-path questions stay open.
+- Downstream: the Sales-Tax County essay (research/2026-12-17) fits C14. The open clarification on enumeration (research/2026-12-16) is settled in part by H15: its questions on scope and source are answered. H18 answers its question on local governments: the charter is the local constitution.
+- Kansas today: city home rule is in the Kansas Constitution (Article 12, Section 5), but a city council can adopt a charter ordinance by a two-thirds vote, with a public vote only if the council calls one or enough voters petition. County home rule comes from statute (K.S.A. 19-101a). Neither meets H18. The change needs an amendment to the Kansas Constitution.
 
 ## Red team / blue team
 
@@ -248,8 +269,12 @@ The Master Framework says controls override the plan. These need a follow-up ame
    **Blue:** H16 says no one gets more than one vote. Under a sales tax, nearly everyone who buys anything is a taxpayer.
 7. **Red:** "No guarantee means workers carry the investment risk."
    **Blue:** Yes, for new promises. In return they own the account. Promises already earned are kept.
-8. **Red:** "Fourteen rules in one amendment is too much at once."
+8. **Red:** "Fifteen rules in one amendment is too much at once."
    **Blue:** They depend on each other, and the founder can strike any rule before adoption.
+9. **Red:** "Small townships and special districts can't write constitutions."
+   **Blue:** They can adopt one short model charter: a page listing their powers, with local voters approving it.
+10. **Red:** "A 60% rule lets a minority block change."
+   **Blue:** Yes, on the charter only. Ordinary budgets and ordinances still pass by ordinary votes.
 
 - Status: OPEN for the founder's review.
 
@@ -262,4 +287,6 @@ No public money to lobby; no silent increase; every tax on the receipt; one bill
 - K.S.A. 79-3606(a), exempt sales: https://law.justia.com/codes/kansas/2012/chapter79/article36/section79-3606/ (2012 text; confirm the current text before publishing)
 - K.A.R. 92-19-57: https://www.law.cornell.edu/regulations/kansas/K-A-R-92-19-57
 - Kansas Department of Revenue, motor fuel FAQ: https://ksrevenue.gov/faqs-motorfuel.html
+- Kansas Constitution, Article 12, Section 5 (city home rule): https://www.ksrevisor.gov/kanconst/093_012_0005.html
+- Kansas Legislative Research Department, Home Rule (2021): https://klrd.gov/publications/briefing-book-2021/home-rule/
 - Kansas Constitution, Article 11, Section 10: https://www.ksrevisor.gov/kanconst/093_011_0010.html
