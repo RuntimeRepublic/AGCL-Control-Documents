@@ -1,13 +1,13 @@
 # AMD-010 — Taxpayer Supremacy Rules (Controls Alpha, Charlie, Echo, Golf, Hotel, India)
 
-Status: PROPOSED. Not adopted. No control file has changed.
-Record: the proposal file was merged early, by mistake, on 2026-12-19 (pull request #19). That merge published the proposal. It did not adopt any rule (Rule J3).
+Status: ADOPTED 2026-12-19 by the founder (approved in chat after pull request #21 was merged). Takes effect 2026-12-26. The rules are added to the control files in a follow-up pull request.
+Record: the proposal file was merged early, by mistake, on 2026-12-19 (pull request #19). That merge published the proposal. It did not adopt any rule (Rule J3). Adoption came later the same day, as recorded above.
 Proposed: 2026-12-19, by Claude (Opus 5.5) at James Hodges's direction. James chose to place the rules in the existing controls (the count stays at 14), chose which rules go in this round, and set the fuel excise terms.
-Version (Rule J1): if adopted, 00A, 00C, 00E, 00G, 00H and 00I each go from 0.1 to 0.2.
+Version (Rule J1): 00A, 00C, 00E, 00G, 00H and 00I each go from 0.1 to 0.2.
 Notice interval (Rule J6): 7 days after adoption.
 Number note: AMD-007 stays reserved for the Control 000 elite-capture draft.
 
-Evidence labels: [S] James's rule. [C] Claude's suggestion, accepted by James for this round. Details marked "draft figure" are Claude's and need James's decision.
+Evidence labels: [S] James's rule. [C] Claude's suggestion, accepted by James for this round.
 
 All of this is AGCL proposal, not current law. Not legal advice.
 
@@ -211,7 +211,7 @@ Proposed text:
 > - The clawback begins when either of these happens:
 >   1. A program cannot answer at its four-month review (Rule A12). Its unspent money, and any spending it cannot account for, goes back.
 >   2. Spending is ruled invalid.
-> - Taxpayers are repaid in full, with interest, within 90 days. *(90 days and interest are draft figures.)*
+> - Taxpayers are repaid in full, with interest, within 90 days.
 > - The repayment is divided equally among all households on the prebate roll of the government that failed, and paid into their own Sinking Liberty Fund accounts (Point 05.1). No purchase records are kept or used to divide it.
 > - The fund is filled from the government's own operating budget, never from a new tax or an excise.
 > - A government whose fund is short may not start new spending. The one exception is a declared emergency under Rule A4, for one four-month cycle only, with a public answer at the end of it.
@@ -219,7 +219,7 @@ Proposed text:
 
 ## Scope (Rule J4)
 
-- Affected documents if adopted: 00A, 00C, 00E, 00G, 00H, 00I (headers, the sections named above, and an amendment record in each).
+- Affected documents: 00A, 00C, 00E, 00G, 00H, 00I (headers, the sections named above, and an amendment record in each).
 - Existing text changed: one definition in 00H (Enumerated Authority) and one line added to a definition in 00E (Payer Class). Everything else is new text.
 - Intended effect: one visible tax, one class of taxpayer, money spent as promised or returned, and the same limits at every level of government.
 - Unintended risks: listed under Red team / blue team.
@@ -242,17 +242,17 @@ The Master Framework says controls override the plan. These need a follow-up ame
 | Point 07 | Non-enumerated money is split 75% debt, 25% taxpayer | Taxpayers' accounts (I11) |
 | Master Framework | Enumeration is stated for the national level only | Every level (H15) |
 
-## Open items for the founder
+## Items settled by the founder
 
 1. **Who gets the refund? DECIDED 2026-12-19 (James):** an equal share to every household on the prebate roll, paid into their accounts. A sales tax is collected without names, and Points 02 and 07 forbid tracking purchases, so no one can know exactly who paid which dollar. Known trade-off: households that spend more get back less than they paid. The text of I11 now says this.
 2. **Tariffs. DECIDED 2026-12-19 (James):** allowed as the second named exception, with limits (C17). Federal power to levy them is in the U.S. Constitution, Article I, Section 8, Clause 1. Known trade-off: when an importer passes a tariff into the price, the sales tax is charged on that higher price, so part of a tax is taxed. The ledger line in C17 makes the tariff visible, but it does not remove that overlap.
 3. **What counts as administration? DECIDED 2026-12-19 (James):** the excise pays for the road job itself, including engineering and inspection for a named project. Overhead, collection, audit and enforcement come from general funds. C16 now says this.
 4. **Fuel would carry both taxes.** Kansas does not charge sales tax on motor fuel today when the fuel excise has been paid (K.S.A. 79-3606(a); K.A.R. 92-19-57). Under C14 and C16, fuel would carry the sales tax and the excise. That keeps one base for everyone (H13), but it must be said openly.
-5. **Transition for H15.** Label, vote, enforce. Put to James on 2026-12-19 for correction; none was given.
+5. **Transition for H15.** Label, vote, enforce. Adopted as written by James on 2026-12-19.
 6. **How hard should a local charter be to change? DECIDED 2026-12-19 (James):** 60% of voters at a November general election. H18 says even-numbered years because far more Kansans vote then. Local elections have been held in odd-numbered years, when turnout is lower (a 2026 bill, HB 2452, would move them; its final outcome is UNVERIFIED).
-7. **Still draft figures:** the 90 days and the interest in I11.
+7. **90 days and interest in I11:** Claude's figures, adopted as written by James on 2026-12-19.
 8. **The four-month clock. DECIDED 2026-12-19 (James):** every level of government is under NBBF. It answers every four months or the program ends, and if it cannot answer, the clawback begins. A12 and I11 now say this.
-9. **Emergency exception in I11.** Claude's draft, built on Rule A4. Put to James on 2026-12-19 for correction; none was given.
+9. **Emergency exception in I11.** Claude's draft, built on Rule A4. Adopted as written by James on 2026-12-19.
 10. **Essential duties. DECIDED 2026-12-19 (James):** the service continues and the official who failed to answer is suspended. A12 now says this. Suspending an elected official may need its own constitutional language.
 
 ## Regulative Principles check (000 Rule S8)
@@ -301,7 +301,7 @@ The Master Framework says controls override the plan. These need a follow-up ame
 12. **Red:** "A 60% rule lets a minority block change."
    **Blue:** Yes, on the charter only. Ordinary budgets and ordinances still pass by ordinary votes.
 
-- Status: OPEN for the founder's review.
+- Status: CLOSED. Adopted by the founder 2026-12-19.
 
 ## Held for round two
 

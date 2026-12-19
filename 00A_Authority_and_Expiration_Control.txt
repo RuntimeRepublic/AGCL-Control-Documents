@@ -3,10 +3,11 @@ Call name: Control Alpha (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL-governed authority, programs, funds, offices, mechanisms, and delegated powers
-Version: 0.1
-Date: 2026-05-03
-Adopted: 2026-05-03 (first published in this repository, commit abe0239; date recorded by AMD-006, founder to confirm)
-Supersedes: none
+Version: 0.2
+Date: 2026-12-19
+Adopted: 2026-12-19, by the founder (AMD-010)
+Effective: 2026-12-26 (Rule J6, 7 days)
+Supersedes: 0.1 (2026-05-03)
 
 
 I. PURPOSE
@@ -145,6 +146,32 @@ Upon expiration:
 - No funds may be repurposed without reauthorization
 
 
+Rule A12 — One Opportunity to Spend
+Money approved for a purpose is spent on that purpose, within its authorization window, or it goes back under Rule A9.
+
+It may not be:
+- Repurposed
+- Carried over
+- Topped up by a second appropriation for the same need in the same window
+
+A sinking fund or reserve declared in advance, with a stated purpose and limit, is not carryover.
+
+The four-month clock. Every program at every level of government is a node under the Node-Based Budget Framework (NBBF), with a named owner, a budget, a review date and an exit. Every four months the owner answers in public:
+- What was spent, and on what
+- What it produced
+- What is left
+
+If the owner cannot answer by the review date, the program ends and the clawback begins (Rule I11).
+
+Essential duties. Where a constitution or charter requires the service itself, such as a jail or emergency dispatch, the service continues and the official does not:
+- The owner who failed to answer is suspended at once (Rule I3), and the next in line takes over.
+- The service runs at its last approved budget, with no new spending.
+- The new owner has 14 days to answer.
+- Money that cannot be accounted for still goes back under Rule I11.
+
+Money still needed is approved again at the next review. Returning unspent money never counts against a program. There is no reason to rush.
+
+
 IX. ENFORCEMENT
 
 Rule A10 — Automatic Invalidity  
@@ -186,3 +213,15 @@ Authority exists to serve reality.
 When authority outlives reality, liberty collapses.
 
 This Control ensures authority dies before liberty does.
+
+
+XIII. AMENDMENT RECORD
+
+Amendment 0.2 — Taxpayer Supremacy Rules (AMD-010)
+Proposed: 2026-12-19, by pull requests #19 and #21.
+Adopted: 2026-12-19, by the founder.
+Notice interval (Rule J6): 7 days. Takes effect 2026-12-26.
+Sections altered: Header (version 0.2); VIII Funding and Authority Linkage (new Rule A12); new XIII Amendment Record. No existing rule text is changed.
+Intended effect: money is spent for its purpose or returned; every program answers every four months or ends; essential duties continue while the official who failed to answer is suspended.
+Unintended risks and cascade impact (Rules J4, J8): see amendments/2026-12-19_AMD-010_taxpayer-supremacy-rules.md.
+Prior version (Rule J2): 0.1 is preserved unchanged in this repository's history.
