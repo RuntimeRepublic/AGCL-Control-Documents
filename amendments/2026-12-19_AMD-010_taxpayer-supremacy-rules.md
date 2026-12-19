@@ -63,6 +63,12 @@ Government also has ways around limits like these: call spending a "tax break," 
 >
 > If the owner cannot answer by the review date, the program ends and the clawback begins (Rule I11).
 >
+> **Essential duties.** Where a constitution or charter requires the service itself, such as a jail or emergency dispatch, the service continues and the official does not:
+> - The owner who failed to answer is suspended at once (Rule I3), and the next in line takes over.
+> - The service runs at its last approved budget, with no new spending.
+> - The new owner has 14 days to answer.
+> - Money that cannot be accounted for still goes back under Rule I11.
+>
 > Money still needed is approved again at the next review. Returning unspent money never counts against a program. There is no reason to rush.
 
 ### Control Charlie (00C), Section VII, after Rule C8
@@ -246,8 +252,8 @@ The Master Framework says controls override the plan. These need a follow-up ame
 6. **How hard should a local charter be to change? DECIDED 2026-12-19 (James):** 60% of voters at a November general election. H18 says even-numbered years because far more Kansans vote then. Local elections have been held in odd-numbered years, when turnout is lower (a 2026 bill, HB 2452, would move them; its final outcome is UNVERIFIED).
 7. **Still draft figures:** the 90 days and the interest in I11.
 8. **The four-month clock. DECIDED 2026-12-19 (James):** every level of government is under NBBF. It answers every four months or the program ends, and if it cannot answer, the clawback begins. A12 and I11 now say this.
-9. **Emergency exception in I11.** Claude's draft, built on Rule A4. Needs James's decision.
-10. **Essential duties.** If the office that misses its review runs the jail or emergency dispatch, does the service end too? Needs James's decision.
+9. **Emergency exception in I11.** Claude's draft, built on Rule A4. Put to James on 2026-12-19 for correction; none was given.
+10. **Essential duties. DECIDED 2026-12-19 (James):** the service continues and the official who failed to answer is suspended. A12 now says this. Suspending an elected official may need its own constitutional language.
 
 ## Regulative Principles check (000 Rule S8)
 
@@ -290,7 +296,9 @@ The Master Framework says controls override the plan. These need a follow-up ame
    **Blue:** They can adopt one short model charter: a page listing their powers, with local voters approving it.
 10. **Red:** "Money that goes back if unspent causes a rush to spend it."
    **Blue:** The four-month clock removes the reason. Money still needed is approved again at the next review, and returning money never counts against a program. Whoever rushes must answer in public for what it bought.
-11. **Red:** "A 60% rule lets a minority block change."
+11. **Red:** "Ending programs on a missed deadline could close a jail or silence 911."
+   **Blue:** No. Duties a constitution or charter requires keep running. The official loses the post, not the public its service.
+12. **Red:** "A 60% rule lets a minority block change."
    **Blue:** Yes, on the charter only. Ordinary budgets and ordinances still pass by ordinary votes.
 
 - Status: OPEN for the founder's review.
