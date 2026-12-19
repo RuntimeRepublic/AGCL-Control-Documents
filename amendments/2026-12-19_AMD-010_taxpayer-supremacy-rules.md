@@ -55,6 +55,15 @@ Government also has ways around limits like these: call spending a "tax break," 
 > - Topped up by a second appropriation for the same need in the same window
 >
 > A sinking fund or reserve declared in advance, with a stated purpose and limit, is not carryover.
+>
+> **The four-month clock.** Every program at every level of government is a node under the Node-Based Budget Framework (NBBF), with a named owner, a budget, a review date and an exit. Every four months the owner answers in public:
+> - What was spent, and on what
+> - What it produced
+> - What is left
+>
+> If the owner cannot answer by the review date, the program ends and the clawback begins (Rule I11).
+>
+> Money still needed is approved again at the next review. Returning unspent money never counts against a program. There is no reason to rush.
 
 ### Control Charlie (00C), Section VII, after Rule C8
 
@@ -193,10 +202,13 @@ Proposed text:
 > There is one clawback. It pays taxpayers back, and it succeeds because the money is already set aside.
 >
 > - Every government keeps a Taxpayer Repayment Sinking Fund large enough to repay the spending it has at risk of being ruled invalid.
-> - When spending is ruled invalid, taxpayers are repaid in full, with interest, within 90 days. *(90 days and interest are draft figures.)*
+> - The clawback begins when either of these happens:
+>   1. A program cannot answer at its four-month review (Rule A12). Its unspent money, and any spending it cannot account for, goes back.
+>   2. Spending is ruled invalid.
+> - Taxpayers are repaid in full, with interest, within 90 days. *(90 days and interest are draft figures.)*
 > - The repayment is divided equally among all households on the prebate roll of the government that failed, and paid into their own Sinking Liberty Fund accounts (Point 05.1). No purchase records are kept or used to divide it.
 > - The fund is filled from the government's own operating budget, never from a new tax or an excise.
-> - A government whose fund is short may not start new spending.
+> - A government whose fund is short may not start new spending. The one exception is a declared emergency under Rule A4, for one four-month cycle only, with a public answer at the end of it.
 > - The fund pays refunds only. Its balance is public, and any excess goes back to taxpayers.
 
 ## Scope (Rule J4)
@@ -233,6 +245,9 @@ The Master Framework says controls override the plan. These need a follow-up ame
 5. **Transition for H15.** Label, vote, enforce. Put to James on 2026-12-19 for correction; none was given.
 6. **How hard should a local charter be to change? DECIDED 2026-12-19 (James):** 60% of voters at a November general election. H18 says even-numbered years because far more Kansans vote then. Local elections have been held in odd-numbered years, when turnout is lower (a 2026 bill, HB 2452, would move them; its final outcome is UNVERIFIED).
 7. **Still draft figures:** the 90 days and the interest in I11.
+8. **The four-month clock. DECIDED 2026-12-19 (James):** every level of government is under NBBF. It answers every four months or the program ends, and if it cannot answer, the clawback begins. A12 and I11 now say this.
+9. **Emergency exception in I11.** Claude's draft, built on Rule A4. Needs James's decision.
+10. **Essential duties.** If the office that misses its review runs the jail or emergency dispatch, does the service end too? Needs James's decision.
 
 ## Regulative Principles check (000 Rule S8)
 
@@ -262,7 +277,7 @@ The Master Framework says controls override the plan. These need a follow-up ame
 3. **Red:** "A repayment fund becomes a slush fund."
    **Blue:** It pays refunds only, its balance is public, and any excess goes back.
 4. **Red:** "It always succeeds only if someone rules the spending invalid."
-   **Blue:** True. That needs the citizen trigger in 00L, which is still a draft. Adopting 00L should follow.
+   **Blue:** Not only then. A program that cannot answer at its four-month review triggers the clawback by itself, with no ruling needed. For spending that is answered but unlawful, someone still has to rule, and that needs the citizen trigger in 00L, which is still a draft. Adopting 00L should follow.
 5. **Red:** "No administration from the excise just moves the cost to the general fund."
    **Blue:** Yes, on purpose. The cost becomes visible and competes with everything else, so there is a reason to keep it small.
 6. **Red:** "Taxpayer supremacy means votes by wallet."
@@ -273,7 +288,9 @@ The Master Framework says controls override the plan. These need a follow-up ame
    **Blue:** They depend on each other, and the founder can strike any rule before adoption.
 9. **Red:** "Small townships and special districts can't write constitutions."
    **Blue:** They can adopt one short model charter: a page listing their powers, with local voters approving it.
-10. **Red:** "A 60% rule lets a minority block change."
+10. **Red:** "Money that goes back if unspent causes a rush to spend it."
+   **Blue:** The four-month clock removes the reason. Money still needed is approved again at the next review, and returning money never counts against a program. Whoever rushes must answer in public for what it bought.
+11. **Red:** "A 60% rule lets a minority block change."
    **Blue:** Yes, on the charter only. Ordinary budgets and ordinances still pass by ordinary votes.
 
 - Status: OPEN for the founder's review.
