@@ -64,7 +64,8 @@ Government also has ways around limits like these: call spending a "tax break," 
 > - Every government's share comes out of that one tax.
 > - The receipt shows the federal, state and local shares as separate lines.
 > - Each government sets its own share by recorded vote, and that share expires under 00A.
-> - No tax may fall on a tax, on savings already taxed, on income, or on owning property.
+> - No tax may fall on savings already taxed, on income, or on owning property.
+> - No tax may be calculated on another tax. The one exception is a tariff already built into the price of an import (Rule C17).
 >
 > Only two taxes may stand beside it: an excise that meets Rule C16 and a tariff that meets Rule C17.
 
@@ -162,10 +163,8 @@ Proposed text:
 >
 > State and local governments phase this in:
 > 1. **Label.** Every spending line is labeled in the next budget. Nothing is cut because of its label.
-> 2. **Vote.** At the next general election, voters decide which powers to add to their state constitution or local charter.
+> 2. **Vote.** At the next state general election (November of an even-numbered year), voters decide which powers to add to their state constitution or local charter.
 > 3. **Enforce.** After that election, Rule I11 applies to spending that is still NES. If a governing body does not put the question to the voters, enforcement begins on the same date anyway.
->
-> *(The phase-in is a draft, pending James's confirmation.)*
 
 > **Rule H16 — Taxpayer Supremacy First**
 > The first question for every tax, budget, debt and contract is whether it serves the taxpayer who pays for it.
@@ -183,7 +182,7 @@ Proposed text:
 > - It lists the powers granted and the purposes tax money may be spent on.
 > - It complies with the state constitution and the United States Constitution. It may not grant a power that either one denies.
 > - The governing body may not change it by its own vote. Electing new members does not change it.
-> - Changing it takes extraordinary effort: approval by at least 60% of those voting, at a November general election. *(60% is a draft figure.)*
+> - Changing it takes extraordinary effort: approval by at least 60% of those voting, at the state general election in November of an even-numbered year. Adopting the first charter takes the same vote.
 > - A change may be proposed by two-thirds of the governing body or by petition of the voters.
 >
 > A local government without such a charter has no enumerated powers of its own. Its spending follows the phase-in of Rule H15.
@@ -231,8 +230,9 @@ The Master Framework says controls override the plan. These need a follow-up ame
 2. **Tariffs. DECIDED 2026-12-19 (James):** allowed as the second named exception, with limits (C17). Federal power to levy them is in the U.S. Constitution, Article I, Section 8, Clause 1. Known trade-off: when an importer passes a tariff into the price, the sales tax is charged on that higher price, so part of a tax is taxed. The ledger line in C17 makes the tariff visible, but it does not remove that overlap.
 3. **What counts as administration? DECIDED 2026-12-19 (James):** the excise pays for the road job itself, including engineering and inspection for a named project. Overhead, collection, audit and enforcement come from general funds. C16 now says this.
 4. **Fuel would carry both taxes.** Kansas does not charge sales tax on motor fuel today when the fuel excise has been paid (K.S.A. 79-3606(a); K.A.R. 92-19-57). Under C14 and C16, fuel would carry the sales tax and the excise. That keeps one base for everyone (H13), but it must be said openly.
-5. **Transition for H15.** Drafted as label, vote, enforce. Pending James's confirmation.
-6. **How hard should a local charter be to change?** James (2026-12-19): it must take extraordinary effort and may not change just because new board members are elected. The 60% figure in H18 is a draft.
+5. **Transition for H15.** Label, vote, enforce. Put to James on 2026-12-19 for correction; none was given.
+6. **How hard should a local charter be to change? DECIDED 2026-12-19 (James):** 60% of voters at a November general election. H18 says even-numbered years because Kansas holds many local elections in odd-numbered years, when fewer people usually vote.
+7. **Still draft figures:** the 90 days and the interest in I11.
 
 ## Regulative Principles check (000 Rule S8)
 
