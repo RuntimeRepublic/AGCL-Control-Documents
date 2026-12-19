@@ -83,6 +83,8 @@ Government also has ways around limits like these: call spending a "tax break," 
 >
 > A federal, state or local government that cannot pay from general funds to manage an excise may not levy one.
 >
+> For the motor fuel excise, road work means labor, materials, equipment, engineering and inspection charged to a specific, named road or bridge project. Everything else is administrative cost, including department overhead, tax collection, audit and enforcement. A cost that cannot be tied to a named project is administrative.
+>
 > An excise shown to the payer this way is not a hidden or indirect tax under Rule H7.
 
 > **Rule C17 — Tariffs, Limited**
@@ -208,7 +210,7 @@ The Master Framework says controls override the plan. These need a follow-up ame
 
 1. **Who gets the refund? DECIDED 2026-12-19 (James):** an equal share to every household on the prebate roll, paid into their accounts. A sales tax is collected without names, and Points 02 and 07 forbid tracking purchases, so no one can know exactly who paid which dollar. Known trade-off: households that spend more get back less than they paid. The text of I11 now says this.
 2. **Tariffs. DECIDED 2026-12-19 (James):** allowed as the second named exception, with limits (C17). Federal power to levy them is in the U.S. Constitution, Article I, Section 8, Clause 1. Known trade-off: when an importer passes a tariff into the price, the sales tax is charged on that higher price, so part of a tax is taxed. The ledger line in C17 makes the tariff visible, but it does not remove that overlap.
-3. **What counts as administration?** Suggested line: labor, materials, equipment and engineering for a specific road project are road work. Department overhead, collection, audit and enforcement are administration.
+3. **What counts as administration? DECIDED 2026-12-19 (James):** the excise pays for the road job itself, including engineering and inspection for a named project. Overhead, collection, audit and enforcement come from general funds. C16 now says this.
 4. **Fuel would carry both taxes.** Kansas does not charge sales tax on motor fuel today when the fuel excise has been paid (K.S.A. 79-3606(a); K.A.R. 92-19-57). Under C14 and C16, fuel would carry the sales tax and the excise. That keeps one base for everyone (H13), but it must be said openly.
 5. **Transition for H15.** See the first red-team item.
 
