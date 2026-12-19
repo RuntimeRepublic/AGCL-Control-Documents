@@ -89,7 +89,7 @@ Government also has ways around limits like these: call spending a "tax break," 
 > A tariff may be levied beside the one tax only if all of these are true:
 >
 > 1. It is federal. No state or local government may levy one.
-> 2. It is charged only on goods and services entering the country, when they enter.
+> 2. It is charged only on goods and services from outside the country: goods when they enter, services when they are paid for.
 > 3. Congress sets the rate by recorded vote. That power may not be delegated (Rule H3).
 > 4. It expires under 00A unless Congress votes to renew it.
 > 5. The same import pays the same rate, whoever brings it in. No company may be given its own exemption.
