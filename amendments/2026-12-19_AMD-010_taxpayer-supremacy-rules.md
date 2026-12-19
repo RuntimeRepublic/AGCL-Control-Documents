@@ -1,6 +1,7 @@
 # AMD-010 — Taxpayer Supremacy Rules (Controls Alpha, Charlie, Echo, Golf, Hotel, India)
 
-Status: PROPOSED (pull request, for the founder's review). Not adopted. No control file is changed by this pull request.
+Status: PROPOSED. Not adopted. No control file has changed.
+Record: the proposal file was merged early, by mistake, on 2026-12-19 (pull request #19). That merge published the proposal. It did not adopt any rule (Rule J3).
 Proposed: 2026-12-19, by Claude (Opus 5.5) at James Hodges's direction. James chose to place the rules in the existing controls (the count stays at 14), chose which rules go in this round, and set the fuel excise terms.
 Version (Rule J1): if adopted, 00A, 00C, 00E, 00G, 00H and 00I each go from 0.1 to 0.2.
 Notice interval (Rule J6): 7 days after adoption.
@@ -159,7 +160,7 @@ Proposed text:
 >
 > - Every government keeps a Taxpayer Repayment Sinking Fund large enough to repay the spending it has at risk of being ruled invalid.
 > - When spending is ruled invalid, taxpayers are repaid in full, with interest, within 90 days. *(90 days and interest are draft figures.)*
-> - Repayment goes to the taxpayers' own Sinking Liberty Fund accounts (Point 05.1).
+> - The repayment is divided equally among all households on the prebate roll of the government that failed, and paid into their own Sinking Liberty Fund accounts (Point 05.1). No purchase records are kept or used to divide it.
 > - The fund is filled from the government's own operating budget, never from a new tax or an excise.
 > - A government whose fund is short may not start new spending.
 > - The fund pays refunds only. Its balance is public, and any excess goes back to taxpayers.
@@ -189,7 +190,7 @@ The Master Framework says controls override the plan. These need a follow-up ame
 
 ## Open items for the founder
 
-1. **Who gets the refund?** A sales tax is collected without names, and Points 02 and 07 forbid tracking purchases. So the system cannot know exactly who paid which dollar. I11 needs a formula. One option: an equal share to every household already on the prebate roll.
+1. **Who gets the refund? DECIDED 2026-12-19 (James):** an equal share to every household on the prebate roll, paid into their accounts. A sales tax is collected without names, and Points 02 and 07 forbid tracking purchases, so no one can know exactly who paid which dollar. Known trade-off: households that spend more get back less than they paid. The text of I11 now says this.
 2. **Tariffs.** Point 02 counts tariffs in the revenue pool. C14 does not mention them. They need to be named as an exception or folded in.
 3. **What counts as administration?** Suggested line: labor, materials, equipment and engineering for a specific road project are road work. Department overhead, collection, audit and enforcement are administration.
 4. **Fuel would carry both taxes.** Kansas does not charge sales tax on motor fuel today when the fuel excise has been paid (K.S.A. 79-3606(a); K.A.R. 92-19-57). Under C14 and C16, fuel would carry the sales tax and the excise. That keeps one base for everyone (H13), but it must be said openly.
