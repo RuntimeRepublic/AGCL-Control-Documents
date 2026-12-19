@@ -3,10 +3,11 @@ Call name: Control Echo (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL-governed borrowing, debt instruments, guarantees, obligations, and future commitments
-Version: 0.1
-Date: 2026-05-03
-Adopted: 2026-05-03 (first published in this repository, commit abe0239; date recorded by AMD-006, founder to confirm)
-Supersedes: none
+Version: 0.2
+Date: 2026-12-19
+Adopted: 2026-12-19, by the founder (AMD-010)
+Effective: 2026-12-26 (Rule J6, 7 days)
+Supersedes: 0.1 (2026-05-03)
 
 
 I. PURPOSE
@@ -39,6 +40,7 @@ Any obligation whose cost, risk, or repayment extends beyond the consenting gene
 
 Payer Class  
 The defined group responsible for repayment.
+Where the payer is the public, the payer class is all taxpayers of that government, alike (Rule H13).
 
 Sunset  
 The fixed termination date beyond which no obligation may exist.
@@ -80,6 +82,20 @@ Rule E4 — Prohibition on Unfunded Liabilities
 Programs creating future payment obligations without dedicated funding are invalid.
 
 Promises without assets are void.
+
+
+Rule E13 — A Promise Is a Debt
+Any commitment to be paid from future revenue is debt, whatever the law or contract calls it.
+
+This includes bonds backed by pledged tax revenue, multi-year tax credits, long-term leases that act as financing, and "moral obligations."
+
+A statement that a commitment "is not a debt" has no effect.
+
+
+Rule E14 — No Guarantee on the Taxpayer's Back
+No government may promise a future benefit or rate of return and leave taxpayers to cover the shortfall.
+
+Promises already earned are kept. Any shortfall behind them is paid off on a published schedule with a fixed end date and fixed dollar payments. The schedule may be shortened. It may never be stretched.
 
 
 VI. BORROWING LIMITS
@@ -176,3 +192,15 @@ XIII. DECLARATION
 A nation that borrows without end mortgages its children.
 
 This Control ensures debt ends before liberty does.
+
+
+XIV. AMENDMENT RECORD
+
+Amendment 0.2 — Taxpayer Supremacy Rules (AMD-010)
+Proposed: 2026-12-19, by pull requests #19 and #21.
+Adopted: 2026-12-19, by the founder.
+Notice interval (Rule J6): 7 days. Takes effect 2026-12-26.
+Sections altered: Header (version 0.2); III Definitions (one line added to Payer Class); V Intergenerational Constraints (new Rules E13, E14); new XIV Amendment Record. Existing text changed: the definition named above.
+Intended effect: commitments count as debt whatever they are called; no new guarantees that taxpayers must cover; earned promises paid off on a schedule that may not be stretched.
+Unintended risks and cascade impact (Rules J4, J8): see amendments/2026-12-19_AMD-010_taxpayer-supremacy-rules.md.
+Prior version (Rule J2): 0.1 is preserved unchanged in this repository's history.

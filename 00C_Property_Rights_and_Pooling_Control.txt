@@ -3,10 +3,11 @@ Call name: Control Charlie (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL-governed assets, accounts, funds, taxes, trusts, benefits, and pooled mechanisms
-Version: 0.1
-Date: 2026-05-03
-Adopted: 2026-05-03 (first published in this repository, commit abe0239; date recorded by AMD-006, founder to confirm)
-Supersedes: none
+Version: 0.2
+Date: 2026-12-19
+Adopted: 2026-12-19, by the founder (AMD-010)
+Effective: 2026-12-26 (Rule J6, 7 days)
+Supersedes: 0.1 (2026-05-03)
 
 
 I. PURPOSE
@@ -118,6 +119,54 @@ No recurring tax may be imposed on owned property absent a corresponding ownersh
 Ownership without title is prohibited.
 
 
+Rule C14 — One Tax, One Bite
+There is one tax: a retail sales tax on new goods and services, collected once, at the point of final sale.
+
+- Every government's share comes out of that one tax.
+- The receipt shows the federal, state and local shares as separate lines.
+- Each government sets its own share by recorded vote, and that share expires under 00A.
+- No tax may fall on savings already taxed, on income, or on owning property.
+- No tax may be calculated on another tax. The one exception is a tariff already built into the price of an import (Rule C17).
+
+Only two taxes may stand beside it: an excise that meets Rule C16 and a tariff that meets Rule C17.
+
+
+Rule C15 — A Fee Is Not a Tax in Disguise
+A fee pays for a specific service the payer chose to use. It may not exceed the cost of providing that service.
+
+A charge that fails either test is a tax, whatever it is called, and falls under Rule C14.
+
+
+Rule C16 — An Excise Serves Its Stated Purpose
+An excise may be levied beside the one tax only if all of these are true:
+
+1. It is named in the constitution of the government that levies it (Rule J12). The motor fuel excise for roads is the only one this Control recognizes.
+2. Every dollar is spent on the purpose for which it was presented to the voters. For motor fuel, that is building and repairing public roads and bridges.
+3. No administrative cost of any kind is paid from it. Collection, management, audit and enforcement are paid from general funds and shown as a separate budget line.
+4. It appears on its own line on the receipt. Neither the excise nor the sales tax is calculated on the other.
+5. It may not be diverted, borrowed against or swept into another fund.
+
+A federal, state or local government that cannot pay from general funds to manage an excise may not levy one.
+
+For the motor fuel excise, road work means labor, materials, equipment, engineering and inspection charged to a specific, named road or bridge project. Everything else is administrative cost, including department overhead, tax collection, audit and enforcement. A cost that cannot be tied to a named project is administrative.
+
+An excise shown to the payer this way is not a hidden or indirect tax under Rule H7.
+
+
+Rule C17 — Tariffs, Limited
+A tariff may be levied beside the one tax only if all of these are true:
+
+1. It is federal. No state or local government may levy one.
+2. It is charged only on goods and services from outside the country: goods when they enter, services when they are paid for.
+3. Congress sets the rate by recorded vote. That power may not be delegated (Rule H3).
+4. It expires under 00A unless Congress votes to renew it.
+5. The same import pays the same rate, whoever brings it in. No company may be given its own exemption.
+6. Its revenue goes to lower the sales tax rate.
+7. The public ledger shows each tariff, its rate and what it raised.
+
+A tariff that meets these terms is not a hidden or indirect tax under Rule H7.
+
+
 VIII. TRUSTS, FUNDS, AND ACCOUNTS
 
 Rule C9 — Trust Partitioning  
@@ -191,3 +240,15 @@ A free system begins with ownership.
 A coercive system begins with pooling.
 
 This Control ensures property is never governed before it is owned.
+
+
+XIV. AMENDMENT RECORD
+
+Amendment 0.2 — Taxpayer Supremacy Rules (AMD-010)
+Proposed: 2026-12-19, by pull requests #19 and #21.
+Adopted: 2026-12-19, by the founder.
+Notice interval (Rule J6): 7 days. Takes effect 2026-12-26.
+Sections altered: Header (version 0.2); VII Taxation and Property (new Rules C14, C15, C16, C17); new XIV Amendment Record. No existing rule text is changed.
+Intended effect: one retail sales tax with visible shares; fees limited to cost; a road-only fuel excise and limited tariffs as the two named exceptions.
+Unintended risks and cascade impact (Rules J4, J8): see amendments/2026-12-19_AMD-010_taxpayer-supremacy-rules.md.
+Prior version (Rule J2): 0.1 is preserved unchanged in this repository's history.

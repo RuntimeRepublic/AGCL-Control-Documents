@@ -3,10 +3,11 @@ Call name: Control India (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL-governed authorities, programs, funds, taxes, debts, and enforcement actions
-Version: 0.1
-Date: 2026-05-03
-Adopted: 2026-05-03 (first published in this repository, commit abe0239; date recorded by AMD-006, founder to confirm)
-Supersedes: none
+Version: 0.2
+Date: 2026-12-19
+Adopted: 2026-12-19, by the founder (AMD-010)
+Effective: 2026-12-26 (Rule J6, 7 days)
+Supersedes: 0.1 (2026-05-03)
 
 
 I. PURPOSE
@@ -87,6 +88,20 @@ Victims of invalid actions are entitled to restitution.
 Restitution precedes punishment.
 
 
+Rule I11 — One Clawback, Fully Funded
+There is one clawback. It pays taxpayers back, and it succeeds because the money is already set aside.
+
+- Every government keeps a Taxpayer Repayment Sinking Fund large enough to repay the spending it has at risk of being ruled invalid.
+- The clawback begins when either of these happens:
+  1. A program cannot answer at its four-month review (Rule A12). Its unspent money, and any spending it cannot account for, goes back.
+  2. Spending is ruled invalid.
+- Taxpayers are repaid in full, with interest, within 90 days.
+- The repayment is divided equally among all households on the prebate roll of the government that failed, and paid into their own Sinking Liberty Fund accounts (Point 05.1). No purchase records are kept or used to divide it.
+- The fund is filled from the government's own operating budget, never from a new tax or an excise.
+- A government whose fund is short may not start new spending. The one exception is a declared emergency under Rule A4, for one four-month cycle only, with a public answer at the end of it.
+- The fund pays refunds only. Its balance is public, and any excess goes back to taxpayers.
+
+
 VII. REMEDY HIERARCHY
 
 Rule I7 — Priority of Remedy  
@@ -156,3 +171,15 @@ XIII. DECLARATION
 A system that cannot enforce its limits will lose them.
 
 This Control ensures violations end authority, not debate.
+
+
+XIV. AMENDMENT RECORD
+
+Amendment 0.2 — Taxpayer Supremacy Rules (AMD-010)
+Proposed: 2026-12-19, by pull requests #19 and #21.
+Adopted: 2026-12-19, by the founder.
+Notice interval (Rule J6): 7 days. Takes effect 2026-12-26.
+Sections altered: Header (version 0.2); VI Personal Consequences (new Rule I11); new XIV Amendment Record. No existing rule text is changed.
+Intended effect: one clawback, paid to taxpayers from money already set aside, triggered by a missed four-month answer or a ruling that spending is invalid.
+Unintended risks and cascade impact (Rules J4, J8): see amendments/2026-12-19_AMD-010_taxpayer-supremacy-rules.md.
+Prior version (Rule J2): 0.1 is preserved unchanged in this repository's history.

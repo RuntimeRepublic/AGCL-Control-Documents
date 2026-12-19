@@ -3,10 +3,11 @@ Call name: Control Hotel (AMD-009)
 American Gold Contract for Liberty (AGCL)
 Status: Foundational Control
 Scope: All AGCL-governed authorities, programs, funds, taxes, debts, enforcement actions, and delegated powers
-Version: 0.1
-Date: 2026-05-03
-Adopted: 2026-05-03 (first published in this repository, commit abe0239; date recorded by AMD-006, founder to confirm)
-Supersedes: none
+Version: 0.2
+Date: 2026-12-19
+Adopted: 2026-12-19, by the founder (AMD-010)
+Effective: 2026-12-26 (Rule J6, 7 days)
+Supersedes: 0.1 (2026-05-03)
 
 
 I. PURPOSE
@@ -32,7 +33,10 @@ Silence does not imply permission.
 III. DEFINITIONS
 
 Enumerated Authority  
-A power explicitly granted to the federal government by the United States Constitution.
+A power explicitly granted to a government by a constitution that binds it.
+For the federal government, that is the United States Constitution.
+For a state, that is its state constitution, within the limits of the United States Constitution.
+For a local government, that is a charter that meets Rule H18, within the limits of both.
 
 Non-Delegation  
 The principle that Congress may not transfer its lawmaking authority to agencies or external entities.
@@ -119,6 +123,62 @@ Spending must align with enumerated authority.
 Redistribution without explicit constitutional authorization is prohibited.
 
 
+Rule H13 — One Class of Taxpayer
+There is one class of taxpayer. The rate and the base are the same for every buyer. The prebate formula is the same for every household.
+
+No exemption, credit, abatement or penalty may name, or be shaped to fit, a person, firm, industry or group.
+
+A term that every person reaches in the same way, such as an age, does not create a second class.
+
+
+Rule H14 — One Form of Government
+Every government, from the nation to the smallest taxing district, is a constitutional republic:
+- Its powers are written down.
+- Those who make its laws, set its taxes and approve its spending are elected.
+- The rights of the minority are protected from the majority.
+
+No unelected board may tax, borrow or pledge tax revenue.
+
+
+Rule H15 — Enumeration at Every Level
+No government, at any level, may spend without a power granted by a constitution that binds it.
+
+Every government labels every spending line before the vote:
+- EPS (Enumerated Powers Spending), with the constitutional clause that grants it
+- NES (Non-Enumerated Spending)
+
+A statute may carry out an enumerated power. It may not create one. An unlabeled line is NES. Powers not granted are reserved to the people.
+
+State and local governments phase this in:
+1. Label. Every spending line is labeled in the next budget. Nothing is cut because of its label.
+2. Vote. At the next state general election (November of an even-numbered year), voters decide which powers to add to their state constitution or local charter.
+3. Enforce. After that election, Rule I11 applies to spending that is still NES. If a governing body does not put the question to the voters, enforcement begins on the same date anyway.
+
+
+Rule H16 — Taxpayer Supremacy First
+The first question for every tax, budget, debt and contract is whether it serves the taxpayer who pays for it.
+
+When a rule can be read two ways, the reading that protects the taxpayer controls.
+
+This rule ranks below Control Zero (000). It gives no one more than one vote.
+
+
+Rule H17 — No Pass-Through
+The rules follow the dollar. A grantee, contractor, authority or association that spends tax money is bound by the same limits as the government that gave it.
+
+
+Rule H18 — The Local Charter Is a Constitution
+Every city, county, school district, township and special district acts under a written charter, or a constitutional section of its charter, that serves as its constitution.
+
+- It lists the powers granted and the purposes tax money may be spent on.
+- It complies with the state constitution and the United States Constitution. It may not grant a power that either one denies.
+- The governing body may not change it by its own vote. Electing new members does not change it.
+- Changing it takes extraordinary effort: approval by at least 60% of those voting, at the state general election in November of an even-numbered year. Adopting the first charter takes the same vote.
+- A change may be proposed by two-thirds of the governing body or by petition of the voters.
+
+A local government without such a charter has no enumerated powers of its own. Its spending follows the phase-in of Rule H15.
+
+
 VIII. JUDICIAL AND LEGAL CONFLICT HANDLING
 
 Rule H9 — Conflict Surfacing  
@@ -170,3 +230,15 @@ XII. DECLARATION
 The Constitution is not a suggestion.
 
 This Control ensures AGCL operates as law, not aspiration.
+
+
+XIII. AMENDMENT RECORD
+
+Amendment 0.2 — Taxpayer Supremacy Rules (AMD-010)
+Proposed: 2026-12-19, by pull requests #19 and #21.
+Adopted: 2026-12-19, by the founder.
+Notice interval (Rule J6): 7 days. Takes effect 2026-12-26.
+Sections altered: Header (version 0.2); III Definitions (Enumerated Authority reworded to cover every level of government); VII Taxation and Spending Compatibility (new Rules H13, H14, H15, H16, H17, H18); new XIII Amendment Record. Existing text changed: the definition named above.
+Intended effect: one class of taxpayer; a constitutional republic at every level; every spending line labeled EPS or NES; the taxpayer comes first; the rules follow the dollar; the local charter is a constitution.
+Unintended risks and cascade impact (Rules J4, J8): see amendments/2026-12-19_AMD-010_taxpayer-supremacy-rules.md.
+Prior version (Rule J2): 0.1 is preserved unchanged in this repository's history.
