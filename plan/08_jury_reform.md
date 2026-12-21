@@ -30,9 +30,9 @@ This eliminates geographic bias and ensures distributed representation.
 
 ---
 
-## One Juror Per State
+## No Two Jurors from the Same State
 
-Each juror must represent a different State.
+Each juror on a jury must come from a different State. This limits who may sit together on one jury; it does not set the size of a jury. A 12-member jury has jurors from 12 different States.
 
 * No duplication of state representation
 * Prevents regional dominance
